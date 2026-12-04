@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:12:59.131Z",
+  "generatedAt": "2026-12-04T23:33:08.782Z",
   "timezone": "America/New_York",
   "location": "Merritt Island, Florida",
   "range": {
@@ -34,6 +34,11 @@
       "id": "nascar-schedule",
       "name": "NASCAR public schedule",
       "url": "https://cf.nascar.com/cacher/{year}/race_list_basic.json"
+    },
+    {
+      "id": "extra-events",
+      "name": "Hand-maintained events",
+      "url": "data/extra-events.json"
     }
   ],
   "coverage": [
@@ -348,15 +353,24 @@
       "emoji": "🥊",
       "competition": "UFC",
       "color": "#ff8a7a"
+    },
+    {
+      "slug": "snowball-derby",
+      "label": "Snowball Derby",
+      "sport": "racing",
+      "sportLabel": "Auto Racing",
+      "emoji": "🏎️",
+      "competition": "59th Snowball Derby",
+      "color": "#c5e4ff"
     }
   ],
   "counts": {
     "requests": 393,
     "failed": 0,
-    "events": 1610,
+    "events": 1622,
     "favorites": 16,
-    "mustWatch": 86,
-    "withBroadcast": 1471
+    "mustWatch": 98,
+    "withBroadcast": 1483
   },
   "warnings": [],
   "events": [
@@ -2941,6 +2955,62 @@
       "mustWatchReasons": []
     },
     {
+      "id": "snowball-2026-qualifying",
+      "date": "2026-12-04",
+      "start": "2026-12-05T00:00:00.000Z",
+      "timeEt": "7:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Fri",
+      "dateLabel": "Fri, Dec 4",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": null,
+      "season": null,
+      "week": null,
+      "name": "Snowball Derby Qualifying",
+      "shortName": "Snowball Derby Qualifying",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Fri, Dec 4 · 7:00 PM ET · Snowball Derby Qualifying · Snowball Derby · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
+    },
+    {
       "id": "401907170",
       "date": "2026-12-04",
       "start": "2026-12-05T00:00:00.000Z",
@@ -4221,6 +4291,62 @@
       "mustWatchReasons": []
     },
     {
+      "id": "snowball-2026-sno-brawl",
+      "date": "2026-12-04",
+      "start": "2026-12-05T01:00:00.000Z",
+      "timeEt": "8:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Fri",
+      "dateLabel": "Fri, Dec 4",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": "Celebrity race, Jay Cutler",
+      "season": null,
+      "week": null,
+      "name": "Dodge Sno-Brawl",
+      "shortName": "Dodge Sno-Brawl",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "Celebrity race, Jay Cutler",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Fri, Dec 4 · 8:00 PM ET · Dodge Sno-Brawl · Snowball Derby · Celebrity race, Jay Cutler · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
+    },
+    {
       "id": "401918438",
       "date": "2026-12-04",
       "start": "2026-12-05T01:00:00.000Z",
@@ -4299,6 +4425,118 @@
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
+    },
+    {
+      "id": "snowball-2026-modifieds",
+      "date": "2026-12-04",
+      "start": "2026-12-05T01:00:01.000Z",
+      "timeEt": "8:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Fri",
+      "dateLabel": "Fri, Dec 4",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": "follows previous race",
+      "season": null,
+      "week": null,
+      "name": "Modifieds of Mayhem 75",
+      "shortName": "Modifieds of Mayhem 75",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "follows previous race",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Fri, Dec 4 · 8:00 PM ET · Modifieds of Mayhem 75 · Snowball Derby · follows previous race · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
+    },
+    {
+      "id": "snowball-2026-crown-stock",
+      "date": "2026-12-04",
+      "start": "2026-12-05T01:00:02.000Z",
+      "timeEt": "8:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Fri",
+      "dateLabel": "Fri, Dec 4",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": "follows previous race",
+      "season": null,
+      "week": null,
+      "name": "Buggy Worx Crown Stock Invitational 25",
+      "shortName": "Buggy Worx Crown Stock Invitational 25",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "follows previous race",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Fri, Dec 4 · 8:00 PM ET · Buggy Worx Crown Stock Invitational 25 · Snowball Derby · follows previous race · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
     },
     {
       "id": "401925899",
@@ -16867,6 +17105,62 @@
       "mustWatchReasons": []
     },
     {
+      "id": "snowball-2026-outlaw-qualifying",
+      "date": "2026-12-05",
+      "start": "2026-12-05T20:00:00.000Z",
+      "timeEt": "3:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Sat",
+      "dateLabel": "Sat, Dec 5",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": null,
+      "season": null,
+      "week": null,
+      "name": "Outlaw Qualifying",
+      "shortName": "Outlaw Qualifying",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Sat, Dec 5 · 3:00 PM ET · Outlaw Qualifying · Snowball Derby · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
+    },
+    {
       "id": "401911749",
       "date": "2026-12-05",
       "start": "2026-12-05T20:00:00.000Z",
@@ -19231,6 +19525,62 @@
       "mustWatchReasons": []
     },
     {
+      "id": "snowball-2026-snowflake-qualifying",
+      "date": "2026-12-05",
+      "start": "2026-12-05T21:00:00.000Z",
+      "timeEt": "4:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Sat",
+      "dateLabel": "Sat, Dec 5",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": null,
+      "season": null,
+      "week": null,
+      "name": "Snowflake 125 Qualifying",
+      "shortName": "Snowflake 125 Qualifying",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Sat, Dec 5 · 4:00 PM ET · Snowflake 125 Qualifying · Snowball Derby · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
+    },
+    {
       "id": "401912511",
       "date": "2026-12-05",
       "start": "2026-12-05T21:00:00.000Z",
@@ -19938,6 +20288,118 @@
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
+    },
+    {
+      "id": "snowball-2026-snowflake-qualifier",
+      "date": "2026-12-05",
+      "start": "2026-12-05T21:00:01.000Z",
+      "timeEt": "4:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Sat",
+      "dateLabel": "Sat, Dec 5",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": "40 laps, top 4 transfer · follows previous race",
+      "season": null,
+      "week": null,
+      "name": "Snowflake 125 Qualifier",
+      "shortName": "Snowflake 125 Qualifier",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "40 laps, top 4 transfer · follows previous race",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Sat, Dec 5 · 4:00 PM ET · Snowflake 125 Qualifier · Snowball Derby · 40 laps, top 4 transfer · follows previous race · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
+    },
+    {
+      "id": "snowball-2026-last-chance",
+      "date": "2026-12-05",
+      "start": "2026-12-05T21:00:02.000Z",
+      "timeEt": "4:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Sat",
+      "dateLabel": "Sat, Dec 5",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": "40 laps, top 4 transfer · follows previous race",
+      "season": null,
+      "week": null,
+      "name": "Snowball Derby Qualifier / Last Chance",
+      "shortName": "Snowball Derby Qualifier / Last Chance",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "40 laps, top 4 transfer · follows previous race",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Sat, Dec 5 · 4:00 PM ET · Snowball Derby Qualifier / Last Chance · Snowball Derby · 40 laps, top 4 transfer · follows previous race · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
     },
     {
       "id": "401920384",
@@ -24096,6 +24558,62 @@
       "mustWatchReasons": []
     },
     {
+      "id": "snowball-2026-outlaw-75",
+      "date": "2026-12-05",
+      "start": "2026-12-06T00:00:00.000Z",
+      "timeEt": "7:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Sat",
+      "dateLabel": "Sat, Dec 5",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": null,
+      "season": null,
+      "week": null,
+      "name": "Faith Chapel Outlaw 75",
+      "shortName": "Faith Chapel Outlaw 75",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Sat, Dec 5 · 7:00 PM ET · Faith Chapel Outlaw 75 · Snowball Derby · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
+    },
+    {
       "id": "401929280",
       "date": "2026-12-05",
       "start": "2026-12-06T00:30:00.000Z",
@@ -25211,6 +25729,62 @@
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
+    },
+    {
+      "id": "snowball-2026-snowflake-125",
+      "date": "2026-12-05",
+      "start": "2026-12-06T01:00:00.000Z",
+      "timeEt": "8:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Sat",
+      "dateLabel": "Sat, Dec 5",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": null,
+      "season": null,
+      "week": null,
+      "name": "Allen Turner Snowflake 125",
+      "shortName": "Allen Turner Snowflake 125",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Sat, Dec 5 · 8:00 PM ET · Allen Turner Snowflake 125 · Snowball Derby · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
     },
     {
       "id": "401913425",
@@ -30100,6 +30674,62 @@
       "mustWatchReasons": []
     },
     {
+      "id": "snowball-2026-pre-race",
+      "date": "2026-12-06",
+      "start": "2026-12-06T18:00:00.000Z",
+      "timeEt": "1:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Sun",
+      "dateLabel": "Sun, Dec 6",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": null,
+      "season": null,
+      "week": null,
+      "name": "Pre-race festivities and driver intros",
+      "shortName": "Pre-race festivities and driver intros",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Sun, Dec 6 · 1:00 PM ET · Pre-race festivities and driver intros · Snowball Derby · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
+    },
+    {
       "id": "401906969",
       "date": "2026-12-06",
       "start": "2026-12-06T18:00:00.000Z",
@@ -32247,6 +32877,62 @@
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
+    },
+    {
+      "id": "snowball-2026-main",
+      "date": "2026-12-06",
+      "start": "2026-12-06T19:00:00.000Z",
+      "timeEt": "2:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Sun",
+      "dateLabel": "Sun, Dec 6",
+      "sport": "Auto Racing",
+      "sportSlug": "racing",
+      "emoji": "🏎️",
+      "league": "Snowball Derby",
+      "leagueSlug": "snowball-derby",
+      "competition": "59th Snowball Derby",
+      "stage": "Main event",
+      "season": null,
+      "week": null,
+      "name": "59th Annual Snowball Derby 300",
+      "shortName": "59th Annual Snowball Derby 300",
+      "format": "race",
+      "status": "scheduled",
+      "statusDetail": "Main event",
+      "venue": "Five Flags Speedway",
+      "teams": [],
+      "broadcasts": [
+        {
+          "name": "FloRacing",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "FloRacing"
+      ],
+      "broadcastSummary": "FloRacing",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#c5e4ff",
+      "headline": "Sun, Dec 6 · 2:00 PM ET · 59th Annual Snowball Derby 300 · Snowball Derby · Main event · FloRacing",
+      "link": null,
+      "session": null,
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "family-pick",
+          "label": "Family pick"
+        }
+      ]
     },
     {
       "id": "401906098",
