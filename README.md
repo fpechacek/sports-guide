@@ -80,6 +80,14 @@ https://site.api.espn.com/apis/site/v2/sports/{sport}/{slug}/scoreboard
 
 Channel abbreviations such as `USA Net` are renamed in `config/channel-names.json`.
 
+## Extra events
+
+`data/extra-events.json` is for sessions ESPN does not list, such as a FloRacing short-track weekend. The morning refresh merges that file into `schedule.json`, then drops a row once its date is before today, the same way it drops yesterday's games.
+
+Add an object under `events`. `id` stays stable (`snowball-2026-qualifying`). `start` is an ISO time with the Eastern offset (`2026-12-04T19:00:00-05:00` is 7:00 PM ET). `sport` defaults to Auto Racing and `broadcast` defaults to FloRacing, which counts as a real listing. Set `"mustWatch": true` and `"mustWatchReason": "Family pick"` to pin it. A session that only says "to follow" uses the previous clock time plus a second or two, so it still reads as that time and sorts after the race it follows, and `"note": "follows previous race"` shows on the card.
+
+Leave a finished weekend in the file. The next refresh omits those dates on its own.
+
 ## Where the listings come from
 
 One source: ESPN's public scoreboard JSON. No API key.

@@ -1,3 +1,4 @@
+import { applyWatchPins, listingsFromExtra } from "./extra-events.mjs";
 import { listingsFromNascarRaces, nascarScheduleUrl, NASCAR_SERIES, yearsCovering } from "./nascar.mjs";
 import { classifyMustWatch } from "./must-watch.mjs";
 import { listingsFromScoreboard } from "./normalize.mjs";
@@ -11,6 +12,7 @@ const COVERAGE = [
   "TBD at TBD placeholders are dropped. College football keeps the FBS slate, including an FBS team hosting an FCS opponent, and drops FCS-only games.",
   "UFC is one row per fight. Auto racing is one row per session. Formula 1 sessions are Practice 1, Practice 2, Practice 3, Qualifying, Sprint Shootout, Sprint, and Race, with the TV or stream ESPN lists.",
   "NASCAR Cup, the O'Reilly Auto Parts Series, and the Craftsman Truck Series add practice and qualifying from NASCAR's public schedule. The race keeps the ESPN TV listing. A practice or qualifying session with no channel says the channel is not announced.",
+  "Hand-maintained events in data/extra-events.json are merged on every refresh. A FloRacing listing is a real broadcast. Events stay only while their date is inside the window.",
 ];
 
 async function mapPool(items, limit, worker) {
@@ -38,7 +40,7 @@ export function scoreboardUrl(league, ymd) {
   return `https://site.api.espn.com/apis/site/v2/sports/${league.sport}/${league.slug}/scoreboard?${params}`;
 }
 
-export async function buildSchedule({ now = new Date(), days = 14, leagues, favorites, channelNames, mustWatch, meta, fetchJson }) {
+export async function buildSchedule({ now = new Date(), days = 14, leagues, favorites, channelNames, mustWatch, extraEvents = [], meta, fetchJson }) {
   const start = todayEt(now);
   const end = addDays(start, days - 1);
   const dates = eachDate(start, end);
@@ -90,6 +92,10 @@ export async function buildSchedule({ now = new Date(), days = 14, leagues, favo
     }
   }
 
+  const extra = listingsFromExtra(extraEvents, { start, end });
+  warnings.push(...extra.warnings);
+  for (const listing of extra.listings) byId.set(`${listing.leagueSlug}:${listing.id}`, listing);
+
   const events = [...byId.values()].sort((a, b) => {
     const byStart = a.start.localeCompare(b.start);
     if (byStart !== 0) return byStart;
@@ -107,6 +113,7 @@ export async function buildSchedule({ now = new Date(), days = 14, leagues, favo
       event.mustWatch = event.favorite;
       event.mustWatchReasons = event.favorite ? [{ id: "my-team", label: "My team" }] : [];
     }
+    applyWatchPins(event, extra.pins);
   }
 
   const favoriteEvents = events.filter((event) => event.favorite).length;
@@ -135,6 +142,15 @@ export async function buildSchedule({ now = new Date(), days = 14, leagues, favo
             },
           ]
         : []),
+      ...(extra.listings.length > 0
+        ? [
+            {
+              id: "extra-events",
+              name: "Hand-maintained events",
+              url: "data/extra-events.json",
+            },
+          ]
+        : []),
     ],
     coverage: COVERAGE,
     favorites: favorites.map((favorite) => ({
@@ -143,16 +159,19 @@ export async function buildSchedule({ now = new Date(), days = 14, leagues, favo
       sport: favorite.sport,
       leagues: favorite.leagues ?? [],
     })),
-    leagues: activeLeagues.map((league) => ({
-      slug: league.slug,
-      label: league.label,
-      sport: league.sport,
-      sportLabel: league.sportLabel,
-      emoji: league.emoji,
-      competition: league.competition,
-      color: league.color,
-      ...(league.groups ? { groups: String(league.groups) } : {}),
-    })),
+    leagues: [
+      ...activeLeagues.map((league) => ({
+        slug: league.slug,
+        label: league.label,
+        sport: league.sport,
+        sportLabel: league.sportLabel,
+        emoji: league.emoji,
+        competition: league.competition,
+        color: league.color,
+        ...(league.groups ? { groups: String(league.groups) } : {}),
+      })),
+      ...extra.leagues.filter((league) => !activeLeagues.some((item) => item.slug === league.slug)),
+    ],
     counts: {
       requests,
       failed,

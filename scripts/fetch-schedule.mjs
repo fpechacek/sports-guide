@@ -67,6 +67,12 @@ async function main() {
   const leagueConfig = await readJson("config/leagues.json");
   const channelNames = await readJson("config/channel-names.json");
   const mustWatch = await readJson("config/must-watch.json");
+  let extraEvents = [];
+  try {
+    extraEvents = await readJson("data/extra-events.json");
+  } catch (error) {
+    if (error?.code !== "ENOENT") throw error;
+  }
   const favorites = favoriteConfig.favorites ?? [];
   const leagues = leagueConfig.leagues ?? [];
   let signals = [];
@@ -92,6 +98,7 @@ async function main() {
     favorites,
     channelNames,
     mustWatch: { ...mustWatch, signals },
+    extraEvents,
     meta: {
       timezone: favoriteConfig.timezone ?? "America/New_York",
       location: favoriteConfig.location ?? "Merritt Island, Florida",

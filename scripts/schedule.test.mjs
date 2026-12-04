@@ -926,3 +926,59 @@ test("a checkbox hides an automatic Must Watch game and keeps a manual one", () 
   assert.deepEqual(stale.pinned, { keep: "2026-11-22" });
   assert.deepEqual(stale.hidden, {});
 });
+
+test("extra events stay in the window, on FloRacing, and pinned after a refresh", async () => {
+  const file = JSON.parse(await readFile(new URL("../data/extra-events.json", import.meta.url), "utf8"));
+  const schedule = await buildSchedule({
+    now: new Date("2026-12-04T23:30:00Z"),
+    days: 3,
+    leagues: [leagues.nfl],
+    favorites,
+    channelNames,
+    mustWatch: { womensLeagues: ["wnba"], signals: [] },
+    extraEvents: file,
+    meta: { timezone: "America/New_York", location: "Merritt Island, Florida" },
+    fetchJson: async () => ({ events: [] }),
+  });
+  const snow = schedule.events.filter((event) => event.leagueSlug === "snowball-derby");
+  assert.equal(snow.length, 12);
+  assert.deepEqual(
+    snow.map((event) => `${event.date} ${event.timeEt} ${event.name}`),
+    [
+      "2026-12-04 7:00 PM Snowball Derby Qualifying",
+      "2026-12-04 8:00 PM Dodge Sno-Brawl",
+      "2026-12-04 8:00 PM Modifieds of Mayhem 75",
+      "2026-12-04 8:00 PM Buggy Worx Crown Stock Invitational 25",
+      "2026-12-05 3:00 PM Outlaw Qualifying",
+      "2026-12-05 4:00 PM Snowflake 125 Qualifying",
+      "2026-12-05 4:00 PM Snowflake 125 Qualifier",
+      "2026-12-05 4:00 PM Snowball Derby Qualifier / Last Chance",
+      "2026-12-05 7:00 PM Faith Chapel Outlaw 75",
+      "2026-12-05 8:00 PM Allen Turner Snowflake 125",
+      "2026-12-06 1:00 PM Pre-race festivities and driver intros",
+      "2026-12-06 2:00 PM 59th Annual Snowball Derby 300",
+    ],
+  );
+  for (const event of snow) {
+    assert.equal(event.sport, "Auto Racing");
+    assert.equal(event.sportSlug, "racing");
+    assert.equal(event.status, "scheduled");
+    assert.deepEqual(event.streaming, ["FloRacing"]);
+    assert.equal(event.mustWatch, true);
+    assert.equal(event.mustWatchReasons[0].label, "Family pick");
+  }
+  assert.equal(snow.find((event) => event.id === "snowball-2026-modifieds").stage, "follows previous race");
+  assert.equal(schedule.leagues.some((league) => league.slug === "snowball-derby"), true);
+
+  const later = await buildSchedule({
+    now: new Date("2026-12-07T15:00:00Z"),
+    days: 2,
+    leagues: [leagues.nfl],
+    favorites,
+    channelNames,
+    extraEvents: file,
+    meta: { timezone: "America/New_York", location: "Merritt Island, Florida" },
+    fetchJson: async () => ({ events: [] }),
+  });
+  assert.equal(later.events.some((event) => event.leagueSlug === "snowball-derby"), false);
+});
