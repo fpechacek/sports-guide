@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:16:26.272Z",
+  "generatedAt": "2026-12-17T15:55:55.879Z",
   "timezone": "America/New_York",
   "location": "Merritt Island, Florida",
   "range": {
@@ -357,7 +357,7 @@
     "events": 1295,
     "favorites": 18,
     "mustWatch": 83,
-    "withBroadcast": 1212
+    "withBroadcast": 1215
   },
   "warnings": [],
   "events": [
@@ -912,10 +912,10 @@
       "broadcastSummary": "Paramount+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "EVE -370",
+        "spread": "EVE -340",
         "overUnder": "2.5",
-        "homeMoneyline": "+850",
-        "awayMoneyline": "-370",
+        "homeMoneyline": "+800",
+        "awayMoneyline": "-340",
         "homeAbbreviation": "FLE",
         "awayAbbreviation": "EVE"
       },
@@ -1184,7 +1184,7 @@
         "spread": "CSKA -160",
         "overUnder": "3.5",
         "homeMoneyline": "-160",
-        "awayMoneyline": "+390",
+        "awayMoneyline": "+370",
         "homeAbbreviation": "CSKA",
         "awayAbbreviation": "THUN"
       },
@@ -1455,10 +1455,10 @@
       "broadcastSummary": "Paramount+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "GENT +100",
-        "overUnder": "3.5",
-        "homeMoneyline": "+100",
-        "awayMoneyline": "+265",
+        "spread": "GENT +105",
+        "overUnder": "2.5",
+        "homeMoneyline": "+105",
+        "awayMoneyline": "+245",
         "homeAbbreviation": "GENT",
         "awayAbbreviation": "SKBR"
       },
@@ -1633,7 +1633,7 @@
         "provider": "DraftKings",
         "spread": "SCF -525",
         "overUnder": "2.5",
-        "homeMoneyline": "+1500",
+        "homeMoneyline": "+1600",
         "awayMoneyline": "-525",
         "homeAbbreviation": "ZAL",
         "awayAbbreviation": "SCF"
@@ -1807,10 +1807,10 @@
       "broadcastSummary": "Paramount+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "RSB +100",
+        "spread": "RSB +105",
         "overUnder": "2.5",
-        "homeMoneyline": "+100",
-        "awayMoneyline": "+260",
+        "homeMoneyline": "+105",
+        "awayMoneyline": "+250",
         "homeAbbreviation": "RSB",
         "awayAbbreviation": "TRAB"
       },
@@ -3175,10 +3175,10 @@
       "broadcastSummary": "ACCNX",
       "odds": {
         "provider": "DraftKings",
-        "spread": "NCSU -4.5",
+        "spread": "NCSU -5.5",
         "overUnder": "137.5",
-        "homeMoneyline": "+154",
-        "awayMoneyline": "-185",
+        "homeMoneyline": "+190",
+        "awayMoneyline": "-230",
         "homeAbbreviation": "FSU",
         "awayAbbreviation": "NCSU"
       },
@@ -3890,7 +3890,7 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "TA&M -44.5",
-        "overUnder": "164.5",
+        "overUnder": "163.5",
         "homeMoneyline": "OFF",
         "awayMoneyline": "OFF",
         "homeAbbreviation": "TA&M",
@@ -4066,7 +4066,7 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "WAG -1.5",
-        "overUnder": "135.5",
+        "overUnder": "136.5",
         "homeMoneyline": "-123",
         "awayMoneyline": "+102",
         "homeAbbreviation": "WAG",
@@ -4153,7 +4153,7 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "LIB -21.5",
+        "spread": "LIB -20.5",
         "overUnder": "134.5",
         "homeMoneyline": "-3800",
         "awayMoneyline": "+1860",
@@ -4478,10 +4478,10 @@
       "broadcastSummary": "ESPN+ · NESN · ABC32 · Blues App · BN+",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "BOS -130",
+        "spread": "BOS -135",
         "overUnder": "6.5",
-        "homeMoneyline": "-130",
-        "awayMoneyline": "+110",
+        "homeMoneyline": "-135",
+        "awayMoneyline": "+114",
         "homeAbbreviation": "BOS",
         "awayAbbreviation": "STL"
       },
@@ -5238,10 +5238,10 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "GTWN -2.5",
+        "spread": "GTWN -1.5",
         "overUnder": "124.5",
-        "homeMoneyline": "-155",
-        "awayMoneyline": "+130",
+        "homeMoneyline": "-130",
+        "awayMoneyline": "+110",
         "homeAbbreviation": "GTWN",
         "awayAbbreviation": "DAV"
       },
@@ -6727,7 +6727,7 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "HCU -9.5",
-        "overUnder": "144.5",
+        "overUnder": "143.5",
         "homeMoneyline": "-464",
         "awayMoneyline": "+361",
         "homeAbbreviation": "HCU",
@@ -6895,7 +6895,7 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "OU -26.5",
-        "overUnder": "144.5",
+        "overUnder": "143.5",
         "homeMoneyline": "-10000",
         "awayMoneyline": "+3400",
         "homeAbbreviation": "OU",
@@ -8578,10 +8578,10 @@
       "broadcastSummary": "Paramount+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "LAZ +110",
+        "spread": "LAZ +105",
         "overUnder": "3.5",
-        "homeMoneyline": "+185",
-        "awayMoneyline": "+110",
+        "homeMoneyline": "+200",
+        "awayMoneyline": "+105",
         "homeAbbreviation": "FRO",
         "awayAbbreviation": "LAZ"
       },
@@ -9074,7 +9074,7 @@
       "broadcastSummary": "ESPN",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "ALA -15.5",
+        "spread": "ALA -16.5",
         "overUnder": "54.5",
         "homeMoneyline": "-650",
         "awayMoneyline": "+470",
@@ -9162,10 +9162,10 @@
       "broadcastSummary": "Fandango",
       "odds": {
         "provider": "DraftKings",
-        "spread": "MUN -285",
+        "spread": "MUN -270",
         "overUnder": "3.5",
-        "homeMoneyline": "-285",
-        "awayMoneyline": "+550",
+        "homeMoneyline": "-270",
+        "awayMoneyline": "+500",
         "homeAbbreviation": "MUN",
         "awayAbbreviation": "SVW"
       },
@@ -15623,16 +15623,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "YouTube",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "YouTube"
+      ],
+      "broadcastSummary": "YouTube",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Fri, Dec 18 · 10:00 PM ET · Oregon State Beavers at Idaho State Bengals · NCAAW · channel not announced",
+      "headline": "Fri, Dec 18 · 10:00 PM ET · Oregon State Beavers at Idaho State Bengals · NCAAW · YouTube",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401928314/oregon-st-idaho-st",
       "session": null,
       "mustWatch": false,
@@ -15772,16 +15783,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "YouTube",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "YouTube"
+      ],
+      "broadcastSummary": "YouTube",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Dec 19 · 12:30 AM ET · San Francisco Dons at Ball State Cardinals · NCAAW · channel not announced",
+      "headline": "Sat, Dec 19 · 12:30 AM ET · San Francisco Dons at Ball State Cardinals · NCAAW · YouTube",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401917760/san-francisco-ball-state",
       "session": null,
       "mustWatch": false,
@@ -32230,16 +32252,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "YouTube",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "YouTube"
+      ],
+      "broadcastSummary": "YouTube",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Dec 19 · 10:00 PM ET · Oregon State Beavers at Ball State Cardinals · NCAAW · channel not announced",
+      "headline": "Sat, Dec 19 · 10:00 PM ET · Oregon State Beavers at Ball State Cardinals · NCAAW · YouTube",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401928315/oregon-st-ball-state",
       "session": null,
       "mustWatch": false,
@@ -35859,7 +35892,7 @@
         "provider": "Draft Kings",
         "spread": "CIN -3.5",
         "overUnder": "55.5",
-        "homeMoneyline": "+162",
+        "homeMoneyline": "+163",
         "awayMoneyline": "-194",
         "homeAbbreviation": "CAR",
         "awayAbbreviation": "CIN"
@@ -45173,8 +45206,8 @@
         "provider": "Draft Kings",
         "spread": "MIN -4.5",
         "overUnder": "44.5",
-        "homeMoneyline": "-223",
-        "awayMoneyline": "+185",
+        "homeMoneyline": "-215",
+        "awayMoneyline": "+179",
         "homeAbbreviation": "MIN",
         "awayAbbreviation": "DET"
       },
@@ -56153,7 +56186,7 @@
         "spread": "KC -10.5",
         "overUnder": "37.5",
         "homeMoneyline": "-620",
-        "awayMoneyline": "+459",
+        "awayMoneyline": "+456",
         "homeAbbreviation": "KC",
         "awayAbbreviation": "NE"
       },
