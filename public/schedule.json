@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T15:55:42.755Z",
+  "generatedAt": "2026-12-23T16:47:25.831Z",
   "timezone": "America/New_York",
   "location": "Merritt Island, Florida",
   "range": {
@@ -356,8 +356,8 @@
     "failed": 0,
     "events": 1209,
     "favorites": 21,
-    "mustWatch": 87,
-    "withBroadcast": 1116
+    "mustWatch": 88,
+    "withBroadcast": 1114
   },
   "warnings": [],
   "events": [
@@ -696,10 +696,10 @@
       "broadcastSummary": "NEC Front Row",
       "odds": {
         "provider": "DraftKings",
-        "spread": "WAG -4.5",
+        "spread": "WAG -5.5",
         "overUnder": "130.5",
-        "homeMoneyline": "-179",
-        "awayMoneyline": "+147",
+        "homeMoneyline": "-230",
+        "awayMoneyline": "+188",
         "homeAbbreviation": "WAG",
         "awayAbbreviation": "NJIT"
       },
@@ -1048,10 +1048,10 @@
       "broadcastSummary": "ESPN",
       "odds": {
         "provider": "DraftKings",
-        "spread": "UL -4",
+        "spread": "UL -5.5",
         "overUnder": "48.5",
-        "homeMoneyline": "+160",
-        "awayMoneyline": "-192",
+        "homeMoneyline": "+180",
+        "awayMoneyline": "-218",
         "homeAbbreviation": "JXST",
         "awayAbbreviation": "UL"
       },
@@ -1225,9 +1225,9 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "CONN -13.5",
-        "overUnder": "146.5",
-        "homeMoneyline": "-1020",
-        "awayMoneyline": "+710",
+        "overUnder": "145.5",
+        "homeMoneyline": "-980",
+        "awayMoneyline": "+690",
         "homeAbbreviation": "CONN",
         "awayAbbreviation": "GTWN"
       },
@@ -1312,10 +1312,10 @@
       "broadcastSummary": "USA Network",
       "odds": {
         "provider": "DraftKings",
-        "spread": "UNM -2.5",
+        "spread": "UNM -3.5",
         "overUnder": "163.5",
-        "homeMoneyline": "+126",
-        "awayMoneyline": "-152",
+        "homeMoneyline": "+130",
+        "awayMoneyline": "-158",
         "homeAbbreviation": "BOIS",
         "awayAbbreviation": "UNM"
       },
@@ -1495,8 +1495,8 @@
         "provider": "DraftKings",
         "spread": "ORST -2.5",
         "overUnder": "167.5",
-        "homeMoneyline": "-144",
-        "awayMoneyline": "+120",
+        "homeMoneyline": "-149",
+        "awayMoneyline": "+123",
         "homeAbbreviation": "ORST",
         "awayAbbreviation": "SCU"
       },
@@ -1833,8 +1833,8 @@
         "provider": "DraftKings",
         "spread": "ATL -2.5",
         "overUnder": "219.5",
-        "homeMoneyline": "-130",
-        "awayMoneyline": "+110",
+        "homeMoneyline": "-134",
+        "awayMoneyline": "+114",
         "homeAbbreviation": "ATL",
         "awayAbbreviation": "DET"
       },
@@ -2095,8 +2095,8 @@
         "provider": "DraftKings",
         "spread": "ORST -1.5",
         "overUnder": "64.5",
-        "homeMoneyline": "-118",
-        "awayMoneyline": "-102",
+        "homeMoneyline": "-115",
+        "awayMoneyline": "-105",
         "homeAbbreviation": "ORST",
         "awayAbbreviation": "STAN"
       },
@@ -2533,7 +2533,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "HOU -5.5",
-        "overUnder": "223.5",
+        "overUnder": "222.5",
         "homeMoneyline": "+181",
         "awayMoneyline": "-218",
         "homeAbbreviation": "PHI",
@@ -3014,7 +3014,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "NO -1.5",
-        "overUnder": "227.5",
+        "overUnder": "229.5",
         "homeMoneyline": "-113",
         "awayMoneyline": "-105",
         "homeAbbreviation": "NO",
@@ -3240,10 +3240,10 @@
       "broadcastSummary": "Arizona's Family CBS5 · KPHE · KPHO · Arizona's Family 3TV · Suns Live · DAZN IND",
       "odds": {
         "provider": "DraftKings",
-        "spread": "PHX -3.5",
-        "overUnder": "225.5",
-        "homeMoneyline": "-148",
-        "awayMoneyline": "+124",
+        "spread": "PHX -2.5",
+        "overUnder": "224.5",
+        "homeMoneyline": "-135",
+        "awayMoneyline": "+114",
         "homeAbbreviation": "PHX",
         "awayAbbreviation": "IND"
       },
@@ -3347,7 +3347,7 @@
       "broadcastSummary": "Prime Video · Spectrum Sports Net · Spectrum Sports Net +",
       "odds": {
         "provider": "DraftKings",
-        "spread": "LAL -4.5",
+        "spread": "LAL -3.5",
         "overUnder": "232.5",
         "homeMoneyline": "-173",
         "awayMoneyline": "+145",
@@ -3544,8 +3544,8 @@
         "provider": "DraftKings",
         "spread": "GS -4.5",
         "overUnder": "228.5",
-        "homeMoneyline": "+156",
-        "awayMoneyline": "-187",
+        "homeMoneyline": "+146",
+        "awayMoneyline": "-174",
         "homeAbbreviation": "LAC",
         "awayAbbreviation": "GS"
       },
@@ -3819,7 +3819,7 @@
         "spread": "HOU -7",
         "overUnder": "36.5",
         "homeMoneyline": "+296",
-        "awayMoneyline": "-371",
+        "awayMoneyline": "-372",
         "homeAbbreviation": "PHI",
         "awayAbbreviation": "HOU"
       },
@@ -4024,7 +4024,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "CHI -3.5",
-        "overUnder": "47.5",
+        "overUnder": "48.5",
         "homeMoneyline": "-175",
         "awayMoneyline": "+147",
         "homeAbbreviation": "CHI",
@@ -4224,8 +4224,8 @@
         "provider": "DraftKings",
         "spread": "BUF -3",
         "overUnder": "52.5",
-        "homeMoneyline": "+146",
-        "awayMoneyline": "-174",
+        "homeMoneyline": "+147",
+        "awayMoneyline": "-175",
         "homeAbbreviation": "DEN",
         "awayAbbreviation": "BUF"
       },
@@ -4529,8 +4529,8 @@
         "provider": "DraftKings",
         "spread": "SEA -3.5",
         "overUnder": "40.5",
-        "homeMoneyline": "-192",
-        "awayMoneyline": "+161",
+        "homeMoneyline": "-191",
+        "awayMoneyline": "+160",
         "homeAbbreviation": "SEA",
         "awayAbbreviation": "LAR"
       },
@@ -5857,8 +5857,8 @@
         "provider": "DraftKings",
         "spread": "CIN -7",
         "overUnder": "53.5",
-        "homeMoneyline": "+266",
-        "awayMoneyline": "-330",
+        "homeMoneyline": "+262",
+        "awayMoneyline": "-324",
         "homeAbbreviation": "IND",
         "awayAbbreviation": "CIN"
       },
@@ -7271,7 +7271,7 @@
         "provider": "DraftKings",
         "spread": "MIN -7",
         "overUnder": "42.5",
-        "homeMoneyline": "-315",
+        "homeMoneyline": "-316",
         "awayMoneyline": "+256",
         "homeAbbreviation": "MIN",
         "awayAbbreviation": "WSH"
@@ -9337,10 +9337,10 @@
       "broadcastSummary": "Fox",
       "odds": {
         "provider": "DraftKings",
-        "spread": "LV -2.5",
+        "spread": "LV -3",
         "overUnder": "51.5",
-        "homeMoneyline": "-149",
-        "awayMoneyline": "+126",
+        "homeMoneyline": "-150",
+        "awayMoneyline": "+127",
         "homeAbbreviation": "LV",
         "awayAbbreviation": "TEN"
       },
@@ -17123,8 +17123,8 @@
         "provider": "DraftKings",
         "spread": "DET -5.5",
         "overUnder": "50.5",
-        "homeMoneyline": "-245",
-        "awayMoneyline": "+202",
+        "homeMoneyline": "-247",
+        "awayMoneyline": "+204",
         "homeAbbreviation": "DET",
         "awayAbbreviation": "NYG"
       },
@@ -29945,8 +29945,13 @@
       "headline": "Wed, Dec 30 · 11:30 AM ET · Louisville Cardinals at Auburn Tigers · NCAAF · Week 1 · ESPN",
       "link": "https://www.espn.com/college-football/game/_/gameId/401874427/louisville-auburn",
       "session": null,
-      "mustWatch": false,
-      "mustWatchReasons": []
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "dgb",
+          "label": "DGB #1"
+        }
+      ]
     },
     {
       "id": "401925736",
@@ -59597,27 +59602,16 @@
           "favorite": false
         }
       ],
-      "broadcasts": [
-        {
-          "name": "DAZN CHA",
-          "kind": "streaming",
-          "market": "home",
-          "region": "us",
-          "lang": "en",
-          "origin": "listed"
-        }
-      ],
+      "broadcasts": [],
       "channels": [],
-      "streaming": [
-        "DAZN CHA"
-      ],
-      "broadcastSummary": "DAZN CHA",
+      "streaming": [],
+      "broadcastSummary": null,
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffb086",
-      "headline": "Sat, Jan 2 · 1:00 PM ET · Cleveland Cavaliers at Charlotte Hornets · NBA · DAZN CHA",
+      "headline": "Sat, Jan 2 · 1:00 PM ET · Cleveland Cavaliers at Charlotte Hornets · NBA · channel not announced",
       "link": "https://www.espn.com/nba/game/_/gameId/401910241/cavaliers-hornets",
       "session": null,
       "mustWatch": false,
@@ -83059,7 +83053,7 @@
         "spread": "BUF -15.5",
         "overUnder": "46.5",
         "homeMoneyline": "+900",
-        "awayMoneyline": "-1580",
+        "awayMoneyline": "-1600",
         "homeAbbreviation": "MIA",
         "awayAbbreviation": "BUF"
       },
@@ -83498,8 +83492,8 @@
         "provider": "DraftKings",
         "spread": "PIT -2.5",
         "overUnder": "41.5",
-        "homeMoneyline": "+117",
-        "awayMoneyline": "-138",
+        "homeMoneyline": "+118",
+        "awayMoneyline": "-139",
         "homeAbbreviation": "TEN",
         "awayAbbreviation": "PIT"
       },
@@ -88650,7 +88644,7 @@
         "spread": "SF -16.5",
         "overUnder": "46.5",
         "homeMoneyline": "-1600",
-        "awayMoneyline": "+910",
+        "awayMoneyline": "+900",
         "homeAbbreviation": "SF",
         "awayAbbreviation": "PHI"
       },
@@ -89132,30 +89126,21 @@
           "region": "us",
           "lang": "en",
           "origin": "listed"
-        },
-        {
-          "name": "DAZN CHA",
-          "kind": "streaming",
-          "market": "away",
-          "region": "us",
-          "lang": "en",
-          "origin": "listed"
         }
       ],
       "channels": [
         "MyMi"
       ],
       "streaming": [
-        "Bucks App",
-        "DAZN CHA"
+        "Bucks App"
       ],
-      "broadcastSummary": "MyMi · Bucks App · DAZN CHA",
+      "broadcastSummary": "MyMi · Bucks App",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffb086",
-      "headline": "Sun, Jan 3 · 5:30 PM ET · Charlotte Hornets at Milwaukee Bucks · NBA · MyMi, Bucks App, DAZN CHA",
+      "headline": "Sun, Jan 3 · 5:30 PM ET · Charlotte Hornets at Milwaukee Bucks · NBA · MyMi, Bucks App",
       "link": "https://www.espn.com/nba/game/_/gameId/401910252/hornets-bucks",
       "session": null,
       "mustWatch": true,
@@ -96714,27 +96699,16 @@
           "favorite": false
         }
       ],
-      "broadcasts": [
-        {
-          "name": "DAZN CHA",
-          "kind": "streaming",
-          "market": "home",
-          "region": "us",
-          "lang": "en",
-          "origin": "listed"
-        }
-      ],
+      "broadcasts": [],
       "channels": [],
-      "streaming": [
-        "DAZN CHA"
-      ],
-      "broadcastSummary": "DAZN CHA",
+      "streaming": [],
+      "broadcastSummary": null,
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffb086",
-      "headline": "Tue, Jan 5 · 7:00 PM ET · Atlanta Hawks at Charlotte Hornets · NBA · DAZN CHA",
+      "headline": "Tue, Jan 5 · 7:00 PM ET · Atlanta Hawks at Charlotte Hornets · NBA · channel not announced",
       "link": "https://www.espn.com/nba/game/_/gameId/401910265/hawks-hornets",
       "session": null,
       "mustWatch": false,
