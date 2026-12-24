@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T15:49:52.202Z",
+  "generatedAt": "2026-12-24T16:41:45.087Z",
   "timezone": "America/New_York",
   "location": "Merritt Island, Florida",
   "range": {
@@ -432,10 +432,10 @@
       "broadcastSummary": "ESPN",
       "odds": {
         "provider": "DraftKings",
-        "spread": "TULN -1.5",
+        "spread": "WYO -1.5",
         "overUnder": "46.5",
-        "homeMoneyline": "-110",
-        "awayMoneyline": "-110",
+        "homeMoneyline": "-108",
+        "awayMoneyline": "-112",
         "homeAbbreviation": "TULN",
         "awayAbbreviation": "WYO"
       },
@@ -525,10 +525,10 @@
       "broadcastSummary": "ESPN",
       "odds": {
         "provider": "DraftKings",
-        "spread": "UNLV -3",
+        "spread": "UNLV -3.5",
         "overUnder": "50.5",
-        "homeMoneyline": "-166",
-        "awayMoneyline": "+140",
+        "homeMoneyline": "-180",
+        "awayMoneyline": "+150",
         "homeAbbreviation": "UNLV",
         "awayAbbreviation": "SDSU"
       },
@@ -620,8 +620,8 @@
         "provider": "DraftKings",
         "spread": "HOU -6.5",
         "overUnder": "35.5",
-        "homeMoneyline": "+263",
-        "awayMoneyline": "-325",
+        "homeMoneyline": "+245",
+        "awayMoneyline": "-301",
         "homeAbbreviation": "PHI",
         "awayAbbreviation": "HOU"
       },
@@ -1026,7 +1026,7 @@
         "provider": "DraftKings",
         "spread": "BUF -3",
         "overUnder": "52.5",
-        "homeMoneyline": "+152",
+        "homeMoneyline": "+151",
         "awayMoneyline": "-180",
         "homeAbbreviation": "DEN",
         "awayAbbreviation": "BUF"
@@ -1331,8 +1331,8 @@
         "provider": "DraftKings",
         "spread": "SEA -3.5",
         "overUnder": "39.5",
-        "homeMoneyline": "-208",
-        "awayMoneyline": "+174",
+        "homeMoneyline": "-204",
+        "awayMoneyline": "+170",
         "homeAbbreviation": "SEA",
         "awayAbbreviation": "LAR"
       },
@@ -1433,8 +1433,8 @@
         "provider": "DraftKings",
         "spread": "DEN -2.5",
         "overUnder": "235.5",
-        "homeMoneyline": "+115",
-        "awayMoneyline": "-137",
+        "homeMoneyline": "+123",
+        "awayMoneyline": "-146",
         "homeAbbreviation": "GS",
         "awayAbbreviation": "DEN"
       },
@@ -2305,7 +2305,7 @@
       "broadcastSummary": "ESPN",
       "odds": {
         "provider": "DraftKings",
-        "spread": "JMU -5.5",
+        "spread": "JMU -4.5",
         "overUnder": "51.5",
         "homeMoneyline": "+170",
         "awayMoneyline": "-205",
@@ -2514,8 +2514,13 @@
       "headline": "Sat, Dec 26 · 3:30 PM ET · Illinois Fighting Illini at North Carolina Tar Heels · NCAAF · Week 1 · ABC",
       "link": "https://www.espn.com/college-football/game/_/gameId/401874419/illinois-north-carolina",
       "session": null,
-      "mustWatch": false,
-      "mustWatchReasons": []
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "dgb",
+          "label": "DGB #5"
+        }
+      ]
     },
     {
       "id": "401910188",
@@ -3773,7 +3778,7 @@
       "mustWatchReasons": [
         {
           "id": "dgb",
-          "label": "DGB #5"
+          "label": "DGB #4"
         }
       ]
     },
@@ -3862,13 +3867,8 @@
       "headline": "Sat, Dec 26 · 7:30 PM ET · Minnesota Golden Gophers at UCF Knights · NCAAF · Week 1 · ABC",
       "link": "https://www.espn.com/college-football/game/_/gameId/401874422/minnesota-ucf",
       "session": null,
-      "mustWatch": true,
-      "mustWatchReasons": [
-        {
-          "id": "dgb",
-          "label": "DGB #4"
-        }
-      ]
+      "mustWatch": false,
+      "mustWatchReasons": []
     },
     {
       "id": "401910192",
@@ -4833,10 +4833,10 @@
       "broadcastSummary": "USA Network · Telemundo",
       "odds": {
         "provider": "DraftKings",
-        "spread": "MAN +100",
+        "spread": "MAN +105",
         "overUnder": "2.5",
-        "homeMoneyline": "+100",
-        "awayMoneyline": "+245",
+        "homeMoneyline": "+105",
+        "awayMoneyline": "+250",
         "homeAbbreviation": "MAN",
         "awayAbbreviation": "NFO"
       },
@@ -5205,8 +5205,8 @@
         "provider": "DraftKings",
         "spread": "BAL -3",
         "overUnder": "41.5",
-        "homeMoneyline": "-156",
-        "awayMoneyline": "+132",
+        "homeMoneyline": "-154",
+        "awayMoneyline": "+130",
         "homeAbbreviation": "BAL",
         "awayAbbreviation": "CLE"
       },
@@ -5292,9 +5292,9 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "LAC -4.5",
-        "overUnder": "41.5",
-        "homeMoneyline": "+176",
-        "awayMoneyline": "-211",
+        "overUnder": "42.5",
+        "homeMoneyline": "+175",
+        "awayMoneyline": "-210",
         "homeAbbreviation": "MIA",
         "awayAbbreviation": "LAC"
       },
@@ -7666,8 +7666,8 @@
         "provider": "DraftKings",
         "spread": "JAX -3.5",
         "overUnder": "54.5",
-        "homeMoneyline": "+166",
-        "awayMoneyline": "-198",
+        "homeMoneyline": "+170",
+        "awayMoneyline": "-204",
         "homeAbbreviation": "DAL",
         "awayAbbreviation": "JAX"
       },
@@ -24806,7 +24806,7 @@
       "broadcastSummary": "ESPN",
       "odds": {
         "provider": "DraftKings",
-        "spread": "ORE -3.5",
+        "spread": "ORE -3",
         "overUnder": "57.5",
         "homeMoneyline": "-166",
         "awayMoneyline": "+140",
@@ -28686,8 +28686,8 @@
         "provider": "DraftKings",
         "spread": "UK -3",
         "overUnder": "45.5",
-        "homeMoneyline": "-155",
-        "awayMoneyline": "+130",
+        "homeMoneyline": "-162",
+        "awayMoneyline": "+136",
         "homeAbbreviation": "UK",
         "awayAbbreviation": "PSU"
       },
@@ -49092,7 +49092,7 @@
       "broadcastSummary": "TNT",
       "odds": {
         "provider": "DraftKings",
-        "spread": "ND -9.5",
+        "spread": "ND -10",
         "overUnder": "43.5",
         "homeMoneyline": "-380",
         "awayMoneyline": "+300",
