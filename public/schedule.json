@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T15:03:45.133Z",
+  "generatedAt": "2026-12-26T15:48:36.467Z",
   "timezone": "America/New_York",
   "location": "Merritt Island, Florida",
   "range": {
@@ -357,7 +357,7 @@
     "events": 1512,
     "favorites": 22,
     "mustWatch": 89,
-    "withBroadcast": 1345
+    "withBroadcast": 1346
   },
   "warnings": [],
   "events": [
@@ -473,7 +473,7 @@
       "shortName": "BOU @ TOT",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "3'",
+      "statusDetail": "HT",
       "venue": "Tottenham Hotspur Stadium",
       "teams": [
         {
@@ -498,7 +498,7 @@
           "homeAway": "home",
           "rank": null,
           "record": "5-5-6",
-          "score": "0",
+          "score": "1",
           "color": "#ffffff",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "conferenceId": null,
@@ -570,7 +570,7 @@
       "shortName": "BHA @ FUL",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "4'",
+      "statusDetail": "HT",
       "venue": "Craven Cottage",
       "teams": [
         {
@@ -581,7 +581,7 @@
           "homeAway": "away",
           "rank": null,
           "record": "9-3-4",
-          "score": "0",
+          "score": "1",
           "color": "#0606fa",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "conferenceId": null,
@@ -658,7 +658,7 @@
       "shortName": "BRE @ IPS",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "4'",
+      "statusDetail": "45'+4'",
       "venue": "Portman Road",
       "teams": [
         {
@@ -746,7 +746,7 @@
       "shortName": "SUN @ EVE",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "4'",
+      "statusDetail": "45'+3'",
       "venue": "Hill Dickinson Stadium",
       "teams": [
         {
@@ -757,7 +757,7 @@
           "homeAway": "away",
           "rank": null,
           "record": "3-5-8",
-          "score": "0",
+          "score": "1",
           "color": "#eb172b",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "conferenceId": null,
@@ -895,8 +895,8 @@
         "provider": "Draft Kings",
         "spread": "NU -1.5",
         "overUnder": "44.5",
-        "homeMoneyline": "-122",
-        "awayMoneyline": "+102",
+        "homeMoneyline": "-118",
+        "awayMoneyline": "-102",
         "homeAbbreviation": "NU",
         "awayAbbreviation": "UVA"
       },
@@ -1005,10 +1005,10 @@
       "broadcastSummary": "NBC · Telemundo · Universo",
       "odds": {
         "provider": "DraftKings",
-        "spread": "LIV -215",
+        "spread": "LIV -205",
         "overUnder": "3.5",
         "homeMoneyline": "+500",
-        "awayMoneyline": "-215",
+        "awayMoneyline": "-205",
         "homeAbbreviation": "HUL",
         "awayAbbreviation": "LIV"
       },
@@ -1200,10 +1200,10 @@
       "broadcastSummary": "ESPN",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "JMU -7.5",
+        "spread": "JMU -8.5",
         "overUnder": "49.5",
-        "homeMoneyline": "+240",
-        "awayMoneyline": "-298",
+        "homeMoneyline": "+260",
+        "awayMoneyline": "-325",
         "homeAbbreviation": "PITT",
         "awayAbbreviation": "JMU"
       },
@@ -1473,7 +1473,7 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "ATL -5.5",
-        "overUnder": "214.5",
+        "overUnder": "213.5",
         "homeMoneyline": "-216",
         "awayMoneyline": "+179",
         "homeAbbreviation": "ATL",
@@ -1973,10 +1973,10 @@
       "broadcastSummary": "ESPN+ · Scripps Sports · The Spot - MTN",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "FLA -125",
+        "spread": "FLA -115",
         "overUnder": "5.5",
-        "homeMoneyline": "-125",
-        "awayMoneyline": "+105",
+        "homeMoneyline": "-115",
+        "awayMoneyline": "-105",
         "homeAbbreviation": "FLA",
         "awayAbbreviation": "TB"
       },
@@ -2584,10 +2584,10 @@
       "broadcastSummary": "ESPN+ · Scripps Sports · DSN",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "NSH -142",
-        "overUnder": "5.5",
-        "homeMoneyline": "-142",
-        "awayMoneyline": "+120",
+        "spread": "NSH -135",
+        "overUnder": "6.5",
+        "homeMoneyline": "-135",
+        "awayMoneyline": "+114",
         "homeAbbreviation": "NSH",
         "awayAbbreviation": "DET"
       },
@@ -2682,10 +2682,10 @@
       "broadcastSummary": "ESPN+ · MINNHL",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "MIN -205",
+        "spread": "MIN -218",
         "overUnder": "6.5",
-        "homeMoneyline": "-205",
-        "awayMoneyline": "+170",
+        "homeMoneyline": "-218",
+        "awayMoneyline": "+180",
         "homeAbbreviation": "MIN",
         "awayAbbreviation": "WPG"
       },
@@ -2857,10 +2857,10 @@
       "broadcastSummary": null,
       "odds": {
         "provider": "Draft Kings",
-        "spread": "DET -3.5",
-        "overUnder": "225.5",
-        "homeMoneyline": "+140",
-        "awayMoneyline": "-166",
+        "spread": "DET -4.5",
+        "overUnder": "224.5",
+        "homeMoneyline": "+155",
+        "awayMoneyline": "-185",
         "homeAbbreviation": "CHI",
         "awayAbbreviation": "DET"
       },
@@ -2982,10 +2982,10 @@
       "broadcastSummary": "NBA TV · KFAA-TV · MavsTV · Arizona's Family CBS5 · Suns Live",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "DAL -3.5",
+        "spread": "DAL -2.5",
         "overUnder": "221.5",
-        "homeMoneyline": "-155",
-        "awayMoneyline": "+131",
+        "homeMoneyline": "-146",
+        "awayMoneyline": "+124",
         "homeAbbreviation": "DAL",
         "awayAbbreviation": "PHX"
       },
@@ -3590,8 +3590,8 @@
       "broadcastSummary": "ClipperVision · DAZN MEM",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "MEM -8.5",
-        "overUnder": "219.5",
+        "spread": "MEM -9.5",
+        "overUnder": "220.5",
         "homeMoneyline": "+286",
         "awayMoneyline": "-359",
         "homeAbbreviation": "LAC",
@@ -4330,10 +4330,10 @@
       "broadcastSummary": "CBS",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "NYJ -3",
-        "overUnder": "41.5",
-        "homeMoneyline": "-152",
-        "awayMoneyline": "+128",
+        "spread": "NYJ -2.5",
+        "overUnder": "40.5",
+        "homeMoneyline": "-138",
+        "awayMoneyline": "+117",
         "homeAbbreviation": "NYJ",
         "awayAbbreviation": "NE"
       },
@@ -7383,8 +7383,8 @@
         "provider": "Draft Kings",
         "spread": "VT -1.5",
         "overUnder": "47.5",
-        "homeMoneyline": "-130",
-        "awayMoneyline": "+110",
+        "homeMoneyline": "-125",
+        "awayMoneyline": "+105",
         "homeAbbreviation": "VT",
         "awayAbbreviation": "ARMY"
       },
@@ -15357,10 +15357,10 @@
       "broadcastSummary": "Peacock",
       "odds": {
         "provider": "DraftKings",
-        "spread": "TOT +155",
+        "spread": "BHA +155",
         "overUnder": "2.5",
-        "homeMoneyline": "+155",
-        "awayMoneyline": "+165",
+        "homeMoneyline": "+165",
+        "awayMoneyline": "+155",
         "homeAbbreviation": "TOT",
         "awayAbbreviation": "BHA"
       },
@@ -15454,10 +15454,10 @@
       "broadcastSummary": "Peacock",
       "odds": {
         "provider": "DraftKings",
-        "spread": "LEE -135",
+        "spread": "LEE -130",
         "overUnder": "2.5",
-        "homeMoneyline": "+380",
-        "awayMoneyline": "-135",
+        "homeMoneyline": "+370",
+        "awayMoneyline": "-130",
         "homeAbbreviation": "HUL",
         "awayAbbreviation": "LEE"
       },
@@ -16090,10 +16090,10 @@
       "broadcastSummary": "USA Network · Universo",
       "odds": {
         "provider": "DraftKings",
-        "spread": "MNC -150",
+        "spread": "MNC -145",
         "overUnder": "2.5",
-        "homeMoneyline": "+370",
-        "awayMoneyline": "-150",
+        "homeMoneyline": "+360",
+        "awayMoneyline": "-145",
         "homeAbbreviation": "EVE",
         "awayAbbreviation": "MNC"
       },
@@ -27491,10 +27491,10 @@
       "broadcastSummary": null,
       "odds": {
         "provider": "DraftKings",
-        "spread": "ARS -175",
+        "spread": "ARS -190",
         "overUnder": "2.5",
-        "homeMoneyline": "+450",
-        "awayMoneyline": "-175",
+        "homeMoneyline": "+475",
+        "awayMoneyline": "-190",
         "homeAbbreviation": "FUL",
         "awayAbbreviation": "ARS"
       },
@@ -27901,10 +27901,10 @@
       "broadcastSummary": null,
       "odds": {
         "provider": "DraftKings",
-        "spread": "LIV +135",
+        "spread": "LIV +140",
         "overUnder": "3.5",
-        "homeMoneyline": "+165",
-        "awayMoneyline": "+135",
+        "homeMoneyline": "+160",
+        "awayMoneyline": "+140",
         "homeAbbreviation": "AVL",
         "awayAbbreviation": "LIV"
       },
@@ -38203,7 +38203,7 @@
       "broadcastSummary": "CBS",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "UCLA -4.5",
+        "spread": "UCLA -5.5",
         "overUnder": "49.5",
         "homeMoneyline": "-198",
         "awayMoneyline": "+164",
@@ -43172,6 +43172,86 @@
       "mustWatchReasons": []
     },
     {
+      "id": "401913911",
+      "date": "2026-12-31",
+      "start": "2026-12-31T21:00:00.000Z",
+      "timeEt": "4:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Thu",
+      "dateLabel": "Thu, Dec 31",
+      "sport": "Basketball",
+      "sportSlug": "basketball",
+      "emoji": "🏀",
+      "league": "NCAAW",
+      "leagueSlug": "womens-college-basketball",
+      "competition": "Women's College Basketball",
+      "stage": null,
+      "season": "regular-season",
+      "week": null,
+      "name": "West Florida Argonauts at Eastern Kentucky Colonels",
+      "shortName": "UWF @ EKU",
+      "format": "teams",
+      "status": "scheduled",
+      "statusDetail": "12/31 - 4:00 PM EST",
+      "venue": "Baptist Health Arena",
+      "teams": [
+        {
+          "id": "2697",
+          "name": "West Florida Argonauts",
+          "shortName": "West Florida",
+          "abbreviation": "UWF",
+          "homeAway": "away",
+          "rank": null,
+          "record": "5-9",
+          "score": null,
+          "color": "#087dc2",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+          "conferenceId": "46",
+          "favorite": false
+        },
+        {
+          "id": "2198",
+          "name": "Eastern Kentucky Colonels",
+          "shortName": "E Kentucky",
+          "abbreviation": "EKU",
+          "homeAway": "home",
+          "rank": null,
+          "record": "11-3",
+          "score": null,
+          "color": "#660819",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
+          "conferenceId": "30",
+          "favorite": false
+        }
+      ],
+      "broadcasts": [
+        {
+          "name": "ESPN+",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "ESPN+"
+      ],
+      "broadcastSummary": "ESPN+",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#f5a6e0",
+      "headline": "Thu, Dec 31 · 4:00 PM ET · West Florida Argonauts at Eastern Kentucky Colonels · NCAAW · ESPN+",
+      "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913911/west-florida-e-kentucky",
+      "session": null,
+      "mustWatch": false,
+      "mustWatchReasons": []
+    },
+    {
       "id": "401914340",
       "date": "2026-12-31",
       "start": "2026-12-31T21:00:00.000Z",
@@ -44292,86 +44372,6 @@
       "color": "#ffcf70",
       "headline": "Thu, Dec 31 · 5:00 PM ET · Life Pacific Warriors at San Diego State Aztecs · NCAAM · YouTube",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929147/life-pacific-san-diego-st",
-      "session": null,
-      "mustWatch": false,
-      "mustWatchReasons": []
-    },
-    {
-      "id": "401913911",
-      "date": "2026-12-31",
-      "start": "2026-12-31T22:00:00.000Z",
-      "timeEt": "5:00 PM",
-      "timeTbd": false,
-      "timeZoneAbbr": "EST",
-      "weekday": "Thu",
-      "dateLabel": "Thu, Dec 31",
-      "sport": "Basketball",
-      "sportSlug": "basketball",
-      "emoji": "🏀",
-      "league": "NCAAW",
-      "leagueSlug": "womens-college-basketball",
-      "competition": "Women's College Basketball",
-      "stage": null,
-      "season": "regular-season",
-      "week": null,
-      "name": "West Florida Argonauts at Eastern Kentucky Colonels",
-      "shortName": "UWF @ EKU",
-      "format": "teams",
-      "status": "scheduled",
-      "statusDetail": "12/31 - 5:00 PM EST",
-      "venue": "Baptist Health Arena",
-      "teams": [
-        {
-          "id": "2697",
-          "name": "West Florida Argonauts",
-          "shortName": "West Florida",
-          "abbreviation": "UWF",
-          "homeAway": "away",
-          "rank": null,
-          "record": "5-9",
-          "score": null,
-          "color": "#087dc2",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
-          "conferenceId": "46",
-          "favorite": false
-        },
-        {
-          "id": "2198",
-          "name": "Eastern Kentucky Colonels",
-          "shortName": "E Kentucky",
-          "abbreviation": "EKU",
-          "homeAway": "home",
-          "rank": null,
-          "record": "11-3",
-          "score": null,
-          "color": "#660819",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
-          "conferenceId": "30",
-          "favorite": false
-        }
-      ],
-      "broadcasts": [
-        {
-          "name": "ESPN+",
-          "kind": "streaming",
-          "market": "national",
-          "region": "us",
-          "lang": "en",
-          "origin": "listed"
-        }
-      ],
-      "channels": [],
-      "streaming": [
-        "ESPN+"
-      ],
-      "broadcastSummary": "ESPN+",
-      "odds": null,
-      "favorite": false,
-      "favoriteIds": [],
-      "favoriteNames": [],
-      "color": "#f5a6e0",
-      "headline": "Thu, Dec 31 · 5:00 PM ET · West Florida Argonauts at Eastern Kentucky Colonels · NCAAW · ESPN+",
-      "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913911/west-florida-e-kentucky",
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
@@ -46579,86 +46579,6 @@
       "mustWatchReasons": []
     },
     {
-      "id": "401913427",
-      "date": "2026-12-31",
-      "start": "2027-01-01T01:00:00.000Z",
-      "timeEt": "8:00 PM",
-      "timeTbd": false,
-      "timeZoneAbbr": "EST",
-      "weekday": "Thu",
-      "dateLabel": "Thu, Dec 31",
-      "sport": "Basketball",
-      "sportSlug": "basketball",
-      "emoji": "🏀",
-      "league": "NCAAM",
-      "leagueSlug": "mens-college-basketball",
-      "competition": "Men's College Basketball",
-      "stage": null,
-      "season": "regular-season",
-      "week": null,
-      "name": "Utah Tech Trailblazers at Idaho Vandals",
-      "shortName": "UTU @ IDHO",
-      "format": "teams",
-      "status": "scheduled",
-      "statusDetail": "12/31 - 8:00 PM EST",
-      "venue": "ICCU Arena",
-      "teams": [
-        {
-          "id": "3101",
-          "name": "Utah Tech Trailblazers",
-          "shortName": "Utah Tech",
-          "abbreviation": "UTU",
-          "homeAway": "away",
-          "rank": null,
-          "record": "7-7",
-          "score": null,
-          "color": null,
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
-          "conferenceId": "5",
-          "favorite": false
-        },
-        {
-          "id": "70",
-          "name": "Idaho Vandals",
-          "shortName": "Idaho",
-          "abbreviation": "IDHO",
-          "homeAway": "home",
-          "rank": null,
-          "record": "6-8",
-          "score": null,
-          "color": "#8c6e4a",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-          "conferenceId": "5",
-          "favorite": false
-        }
-      ],
-      "broadcasts": [
-        {
-          "name": "ESPN+",
-          "kind": "streaming",
-          "market": "national",
-          "region": "us",
-          "lang": "en",
-          "origin": "listed"
-        }
-      ],
-      "channels": [],
-      "streaming": [
-        "ESPN+"
-      ],
-      "broadcastSummary": "ESPN+",
-      "odds": null,
-      "favorite": false,
-      "favoriteIds": [],
-      "favoriteNames": [],
-      "color": "#ffcf70",
-      "headline": "Thu, Dec 31 · 8:00 PM ET · Utah Tech Trailblazers at Idaho Vandals · NCAAM · ESPN+",
-      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913427/utah-tech-idaho",
-      "session": null,
-      "mustWatch": false,
-      "mustWatchReasons": []
-    },
-    {
       "id": "401924727",
       "date": "2026-12-31",
       "start": "2027-01-01T01:00:00.000Z",
@@ -47585,6 +47505,86 @@
       "color": "#f5a6e0",
       "headline": "Thu, Dec 31 · 8:30 PM ET · Eastern Washington Eagles at Southern Utah Thunderbirds · NCAAW · ESPN+",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401914339/e-washington-southern-utah",
+      "session": null,
+      "mustWatch": false,
+      "mustWatchReasons": []
+    },
+    {
+      "id": "401913427",
+      "date": "2026-12-31",
+      "start": "2027-01-01T02:00:00.000Z",
+      "timeEt": "9:00 PM",
+      "timeTbd": false,
+      "timeZoneAbbr": "EST",
+      "weekday": "Thu",
+      "dateLabel": "Thu, Dec 31",
+      "sport": "Basketball",
+      "sportSlug": "basketball",
+      "emoji": "🏀",
+      "league": "NCAAM",
+      "leagueSlug": "mens-college-basketball",
+      "competition": "Men's College Basketball",
+      "stage": null,
+      "season": "regular-season",
+      "week": null,
+      "name": "Utah Tech Trailblazers at Idaho Vandals",
+      "shortName": "UTU @ IDHO",
+      "format": "teams",
+      "status": "scheduled",
+      "statusDetail": "12/31 - 9:00 PM EST",
+      "venue": "ICCU Arena",
+      "teams": [
+        {
+          "id": "3101",
+          "name": "Utah Tech Trailblazers",
+          "shortName": "Utah Tech",
+          "abbreviation": "UTU",
+          "homeAway": "away",
+          "rank": null,
+          "record": "7-7",
+          "score": null,
+          "color": null,
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
+          "conferenceId": "5",
+          "favorite": false
+        },
+        {
+          "id": "70",
+          "name": "Idaho Vandals",
+          "shortName": "Idaho",
+          "abbreviation": "IDHO",
+          "homeAway": "home",
+          "rank": null,
+          "record": "6-8",
+          "score": null,
+          "color": "#8c6e4a",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+          "conferenceId": "5",
+          "favorite": false
+        }
+      ],
+      "broadcasts": [
+        {
+          "name": "ESPN+",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [],
+      "streaming": [
+        "ESPN+"
+      ],
+      "broadcastSummary": "ESPN+",
+      "odds": null,
+      "favorite": false,
+      "favoriteIds": [],
+      "favoriteNames": [],
+      "color": "#ffcf70",
+      "headline": "Thu, Dec 31 · 9:00 PM ET · Utah Tech Trailblazers at Idaho Vandals · NCAAM · ESPN+",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913427/utah-tech-idaho",
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
@@ -77596,7 +77596,7 @@
         "spread": "RMA -1100",
         "overUnder": "3.5",
         "homeMoneyline": "-1100",
-        "awayMoneyline": "+1700",
+        "awayMoneyline": "+1800",
         "homeAbbreviation": "RMA",
         "awayAbbreviation": "GET"
       },
@@ -122312,16 +122312,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "ESPN+",
+          "kind": "streaming",
+          "market": "national",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "ESPN+"
+      ],
+      "broadcastSummary": "ESPN+",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Fri, Jan 8 · 7:30 PM ET · Middle Tennessee Blue Raiders at Sam Houston Bearkats · NCAAW · channel not announced",
+      "headline": "Fri, Jan 8 · 7:30 PM ET · Middle Tennessee Blue Raiders at Sam Houston Bearkats · NCAAW · ESPN+",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401905523/mtsu-sam-houston",
       "session": null,
       "mustWatch": false,
