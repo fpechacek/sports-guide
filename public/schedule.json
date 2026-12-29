@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T16:42:03.030Z",
+  "generatedAt": "2026-12-29T17:27:32.040Z",
   "timezone": "America/New_York",
   "location": "Merritt Island, Florida",
   "range": {
@@ -356,8 +356,8 @@
     "failed": 0,
     "events": 1832,
     "favorites": 21,
-    "mustWatch": 90,
-    "withBroadcast": 1571
+    "mustWatch": 91,
+    "withBroadcast": 1579
   },
   "warnings": [],
   "events": [
@@ -382,8 +382,8 @@
       "name": "Virginia Cavaliers at Clemson Tigers",
       "shortName": "UVA @ CLEM",
       "format": "teams",
-      "status": "scheduled",
-      "statusDetail": "12/29 - 12:00 PM EST",
+      "status": "in-progress",
+      "statusDetail": "7:38 - 1st",
       "venue": "Littlejohn Coliseum",
       "teams": [
         {
@@ -394,7 +394,7 @@
           "homeAway": "away",
           "rank": 7,
           "record": "12-1",
-          "score": null,
+          "score": "19",
           "color": "#232d4b",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
           "conferenceId": "2",
@@ -408,7 +408,7 @@
           "homeAway": "home",
           "rank": null,
           "record": "7-7",
-          "score": null,
+          "score": "26",
           "color": "#f56600",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
           "conferenceId": "2",
@@ -430,21 +430,13 @@
       ],
       "streaming": [],
       "broadcastSummary": "ESPN2",
-      "odds": {
-        "provider": "Draft Kings",
-        "spread": "UVA -10.5",
-        "overUnder": "139.5",
-        "homeMoneyline": "+442",
-        "awayMoneyline": "-581",
-        "homeAbbreviation": "CLEM",
-        "awayAbbreviation": "UVA"
-      },
+      "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffcf70",
       "headline": "Tue, Dec 29 · 12:00 PM ET · Virginia Cavaliers at Clemson Tigers · NCAAM · ESPN2",
-      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918095/virginia-clemson",
+      "link": "https://www.espn.com/mens-college-basketball/game?gameId=401918095",
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
@@ -470,8 +462,8 @@
       "name": "Ohio Wesleyan Battling Bishops at Ohio Bobcats",
       "shortName": "OWU @ OHIO",
       "format": "teams",
-      "status": "scheduled",
-      "statusDetail": "12/29 - 12:00 PM EST",
+      "status": "in-progress",
+      "statusDetail": "End of 1st",
       "venue": "Convocation Center (OH)",
       "teams": [
         {
@@ -482,7 +474,7 @@
           "homeAway": "away",
           "rank": null,
           "record": null,
-          "score": null,
+          "score": "18",
           "color": null,
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2980.png",
           "conferenceId": null,
@@ -496,7 +488,7 @@
           "homeAway": "home",
           "rank": null,
           "record": "6-4",
-          "score": null,
+          "score": "25",
           "color": "#154734",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
           "conferenceId": "14",
@@ -524,7 +516,7 @@
       "favoriteNames": [],
       "color": "#f5a6e0",
       "headline": "Tue, Dec 29 · 12:00 PM ET · Ohio Wesleyan Battling Bishops at Ohio Bobcats · NCAAW · ESPN+",
-      "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401929153/ohio-wesleyan-ohio",
+      "link": "https://www.espn.com/womens-college-basketball/game?gameId=401929153",
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
@@ -836,11 +828,11 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SC -14",
-        "overUnder": "47.5",
-        "homeMoneyline": "-600",
-        "awayMoneyline": "+440",
+        "overUnder": "46.5",
+        "homeMoneyline": "-575",
+        "awayMoneyline": "+425",
         "homeAbbreviation": "SC",
         "awayAbbreviation": "ECU"
       },
@@ -924,11 +916,11 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "OKST -23.5",
         "overUnder": "156.5",
-        "homeMoneyline": "-5300",
-        "awayMoneyline": "+2200",
+        "homeMoneyline": "-6600",
+        "awayMoneyline": "+2500",
         "homeAbbreviation": "OKST",
         "awayAbbreviation": "HCU"
       },
@@ -1012,11 +1004,11 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "DART -6.5",
-        "overUnder": "140.5",
-        "homeMoneyline": "-279",
-        "awayMoneyline": "+226",
+        "overUnder": "138.5",
+        "homeMoneyline": "-292",
+        "awayMoneyline": "+236",
         "homeAbbreviation": "DART",
         "awayAbbreviation": "STO"
       },
@@ -1100,7 +1092,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "HARV -1.5",
         "overUnder": "131.5",
         "homeMoneyline": "-101",
@@ -1313,7 +1305,7 @@
           "record": null,
           "score": null,
           "color": null,
-          "logo": "https://a.espncdn.com/guid/5d8a0729-a361-3cb9-bf43-61b3c40f19e9/logos/default.png",
+          "logo": null,
           "conferenceId": null,
           "favorite": false
         },
@@ -1508,8 +1500,8 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "HOU -34.5",
+        "provider": "DraftKings",
+        "spread": "HOU -33.5",
         "overUnder": "138.5",
         "homeMoneyline": "OFF",
         "awayMoneyline": "+9500",
@@ -2066,10 +2058,10 @@
       "broadcastSummary": "Peacock",
       "odds": {
         "provider": "DraftKings",
-        "spread": "BHA +130",
+        "spread": "BHA +135",
         "overUnder": "2.5",
-        "homeMoneyline": "+215",
-        "awayMoneyline": "+130",
+        "homeMoneyline": "+205",
+        "awayMoneyline": "+135",
         "homeAbbreviation": "TOT",
         "awayAbbreviation": "BHA"
       },
@@ -2974,7 +2966,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CIN -22.5",
         "overUnder": "147.5",
         "homeMoneyline": "-5300",
@@ -3142,7 +3134,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CLEM -3",
         "overUnder": "50.5",
         "homeMoneyline": "-162",
@@ -3157,8 +3149,13 @@
       "headline": "Tue, Dec 29 · 5:30 PM ET · Oklahoma State Cowboys at Clemson Tigers · NCAAF · Week 1 · ESPN",
       "link": "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson",
       "session": null,
-      "mustWatch": false,
-      "mustWatchReasons": []
+      "mustWatch": true,
+      "mustWatchReasons": [
+        {
+          "id": "dgb",
+          "label": "DGB #5"
+        }
+      ]
     },
     {
       "id": "401906778",
@@ -3230,7 +3227,7 @@
       "streaming": [],
       "broadcastSummary": "SEC Network",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "FLA -40.5",
         "overUnder": "147.5",
         "homeMoneyline": "OFF",
@@ -3483,11 +3480,11 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "BRWN -9.5",
         "overUnder": "134.5",
-        "homeMoneyline": "-445",
-        "awayMoneyline": "+348",
+        "homeMoneyline": "-477",
+        "awayMoneyline": "+370",
         "homeAbbreviation": "BRWN",
         "awayAbbreviation": "ME"
       },
@@ -3571,7 +3568,7 @@
       "streaming": [],
       "broadcastSummary": "ACC Network",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SYR -2.5",
         "overUnder": "153.5",
         "homeMoneyline": "+110",
@@ -3664,9 +3661,9 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UMBC -5.5",
-        "overUnder": "135.5",
+        "overUnder": "134.5",
         "homeMoneyline": "-243",
         "awayMoneyline": "+198",
         "homeAbbreviation": "UMBC",
@@ -3752,7 +3749,7 @@
       ],
       "broadcastSummary": "SECN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SC -25.5",
         "overUnder": "141.5",
         "homeMoneyline": "-9400",
@@ -3840,7 +3837,7 @@
       ],
       "broadcastSummary": "Peacock",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "RUTG -28.5",
         "overUnder": "149.5",
         "homeMoneyline": "-10000",
@@ -4664,7 +4661,7 @@
       "streaming": [],
       "broadcastSummary": "Big Ten Network",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MD -21.5",
         "overUnder": "144.5",
         "homeMoneyline": "-3700",
@@ -4752,7 +4749,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "COLU -7.5",
         "overUnder": "148.5",
         "homeMoneyline": "+251",
@@ -5001,10 +4998,10 @@
       "broadcastSummary": "B1G+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "OSU -13.5",
+        "spread": "OSU -12.5",
         "overUnder": "145.5",
-        "homeMoneyline": "-850",
-        "awayMoneyline": "+575",
+        "homeMoneyline": "-700",
+        "awayMoneyline": "+500",
         "homeAbbreviation": "OSU",
         "awayAbbreviation": "ORE"
       },
@@ -5168,9 +5165,9 @@
       ],
       "broadcastSummary": "SECN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UGA -25.5",
-        "overUnder": "166.5",
+        "overUnder": "168.5",
         "homeMoneyline": "-6400",
         "awayMoneyline": "+2500",
         "homeAbbreviation": "UGA",
@@ -5256,7 +5253,7 @@
       ],
       "broadcastSummary": "SECN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "TENN -30.5",
         "overUnder": "140.5",
         "homeMoneyline": "OFF",
@@ -5344,7 +5341,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "BAY -36.5",
         "overUnder": "145.5",
         "homeMoneyline": "OFF",
@@ -5512,7 +5509,7 @@
       ],
       "broadcastSummary": "B1G+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ILL -28.5",
         "overUnder": "168.5",
         "homeMoneyline": "-10000",
@@ -5760,9 +5757,9 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MRST -2.5",
-        "overUnder": "125.5",
+        "overUnder": "126.5",
         "homeMoneyline": "+112",
         "awayMoneyline": "-135",
         "homeAbbreviation": "MSM",
@@ -5848,7 +5845,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MRMK -4.5",
         "overUnder": "127.5",
         "homeMoneyline": "-181",
@@ -5925,7 +5922,7 @@
       "streaming": [],
       "broadcastSummary": null,
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "DRKE -3.5",
         "overUnder": "140.5",
         "homeMoneyline": "+149",
@@ -6013,7 +6010,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "BEL -6.5",
         "overUnder": "144.5",
         "homeMoneyline": "-257",
@@ -6101,7 +6098,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SIE -3.5",
         "overUnder": "167.5",
         "homeMoneyline": "+129",
@@ -6189,7 +6186,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "QUIN -6.5",
         "overUnder": "140.5",
         "homeMoneyline": "+227",
@@ -6517,11 +6514,11 @@
       "streaming": [],
       "broadcastSummary": "truTV",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "VILL -27.5",
         "overUnder": "145.5",
         "homeMoneyline": "-10000",
-        "awayMoneyline": "+3900",
+        "awayMoneyline": "+4000",
         "homeAbbreviation": "VILL",
         "awayAbbreviation": "FDU"
       },
@@ -6674,7 +6671,7 @@
       "streaming": [],
       "broadcastSummary": null,
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ATL -5.5",
         "overUnder": "233.5",
         "homeMoneyline": "-216",
@@ -6751,7 +6748,7 @@
       "streaming": [],
       "broadcastSummary": null,
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CHA -1.5",
         "overUnder": "203.5",
         "homeMoneyline": "-117",
@@ -6848,7 +6845,7 @@
       ],
       "broadcastSummary": "DAZN IND · ClipperVision",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "IND -8.5",
         "overUnder": "223.5",
         "homeMoneyline": "-325",
@@ -6946,7 +6943,7 @@
       ],
       "broadcastSummary": "ESPN+ · CBJNHL",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MTL -148",
         "overUnder": "5.5",
         "homeMoneyline": "-148",
@@ -7043,7 +7040,7 @@
       ],
       "broadcastSummary": "ESPN+ · Prime Video (Local)",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "OTT -155",
         "overUnder": "5.5",
         "homeMoneyline": "-155",
@@ -7155,7 +7152,7 @@
       ],
       "broadcastSummary": "ESPN+ · The Spot - MTN · Scripps Sports",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "TB -125",
         "overUnder": "5.5",
         "homeMoneyline": "-125",
@@ -7262,7 +7259,7 @@
       ],
       "broadcastSummary": "ESPN+ · MSG · DSN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "NYR -155",
         "overUnder": "5.5",
         "homeMoneyline": "-155",
@@ -7360,7 +7357,7 @@
       ],
       "broadcastSummary": "ESPN+ · CARNHL",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CAR -225",
         "overUnder": "6.5",
         "homeMoneyline": "+185",
@@ -7849,10 +7846,10 @@
       "broadcastSummary": "B1G+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "IU -9.5",
+        "spread": "IU -8.5",
         "overUnder": "139.5",
-        "homeMoneyline": "-455",
-        "awayMoneyline": "+350",
+        "homeMoneyline": "-380",
+        "awayMoneyline": "+300",
         "homeAbbreviation": "IU",
         "awayAbbreviation": "RUTG"
       },
@@ -8256,7 +8253,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SFA -8.5",
         "overUnder": "138.5",
         "homeMoneyline": "-373",
@@ -8504,7 +8501,7 @@
       ],
       "broadcastSummary": "SECN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "TEX -36.5",
         "overUnder": "155.5",
         "homeMoneyline": "OFF",
@@ -8592,7 +8589,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "COLO -13.5",
         "overUnder": "145.5",
         "homeMoneyline": "-1220",
@@ -8680,7 +8677,7 @@
       "streaming": [],
       "broadcastSummary": "CBS Sports Network",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ISU -35.5",
         "overUnder": "135.5",
         "homeMoneyline": "OFF",
@@ -8768,7 +8765,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN2",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "KU -37.5",
         "overUnder": "155.5",
         "homeMoneyline": "OFF",
@@ -8856,7 +8853,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "KSU -18.5",
         "overUnder": "147.5",
         "homeMoneyline": "-2500",
@@ -9024,7 +9021,7 @@
       ],
       "broadcastSummary": "B1G+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MINN -21.5",
         "overUnder": "147.5",
         "homeMoneyline": "-4200",
@@ -9192,7 +9189,7 @@
       "streaming": [],
       "broadcastSummary": "ACC Network",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MIA -8.5",
         "overUnder": "150.5",
         "homeMoneyline": "-423",
@@ -9280,7 +9277,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "TCU -23.5",
         "overUnder": "152.5",
         "homeMoneyline": "-5700",
@@ -9368,7 +9365,7 @@
       "streaming": [],
       "broadcastSummary": "NBCSN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "NU -15.5",
         "overUnder": "135.5",
         "homeMoneyline": "-1640",
@@ -9456,7 +9453,7 @@
       ],
       "broadcastSummary": "SECN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "TA&M -36.5",
         "overUnder": "163.5",
         "homeMoneyline": "OFF",
@@ -9544,7 +9541,7 @@
       "streaming": [],
       "broadcastSummary": "FS1",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MSU -24.5",
         "overUnder": "152.5",
         "homeMoneyline": "-6200",
@@ -9632,7 +9629,7 @@
       "streaming": [],
       "broadcastSummary": "SEC Network",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "VAN -48.5",
         "overUnder": "166.5",
         "homeMoneyline": "OFF",
@@ -9720,7 +9717,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ILST -6.5",
         "overUnder": "147.5",
         "homeMoneyline": "+236",
@@ -9808,7 +9805,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MUR -11.5",
         "overUnder": "149.5",
         "homeMoneyline": "-800",
@@ -9896,7 +9893,7 @@
       ],
       "broadcastSummary": "SECN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ARK -22.5",
         "overUnder": "145.5",
         "homeMoneyline": "-5900",
@@ -9984,7 +9981,7 @@
       "streaming": [],
       "broadcastSummary": "NBC",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MIA -1.5",
         "overUnder": "230.5",
         "homeMoneyline": "+103",
@@ -10086,7 +10083,7 @@
       ],
       "broadcastSummary": "DAZN MEM · DAZN SAS",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SA -3.5",
         "overUnder": "218.5",
         "homeMoneyline": "+135",
@@ -10207,11 +10204,11 @@
       ],
       "broadcastSummary": "KSBI · Thunder App · MyMi · Bucks App",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "OKC -12.5",
         "overUnder": "226.5",
         "homeMoneyline": "-620",
-        "awayMoneyline": "+453",
+        "awayMoneyline": "+454",
         "homeAbbreviation": "OKC",
         "awayAbbreviation": "MIL"
       },
@@ -10314,7 +10311,7 @@
       ],
       "broadcastSummary": "ESPN+ · CHSN · Scripps Sports",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "VGK -180",
         "overUnder": "6.5",
         "homeMoneyline": "+150",
@@ -10412,7 +10409,7 @@
       ],
       "broadcastSummary": "ESPN+ · NBC Sports BA",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CGY -125",
         "overUnder": "6.5",
         "homeMoneyline": "-125",
@@ -10668,9 +10665,9 @@
       "streaming": [],
       "broadcastSummary": "Big Ten Network",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "IOWA -21.5",
-        "overUnder": "135.5",
+        "overUnder": "134.5",
         "homeMoneyline": "-5400",
         "awayMoneyline": "+2200",
         "homeAbbreviation": "IOWA",
@@ -10756,8 +10753,8 @@
       ],
       "broadcastSummary": "SECN+",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "AUB -38.5",
+        "provider": "DraftKings",
+        "spread": "AUB -39.5",
         "overUnder": "155.5",
         "homeMoneyline": "OFF",
         "awayMoneyline": "+10000",
@@ -10844,7 +10841,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ORE -4.5",
         "overUnder": "60.5",
         "homeMoneyline": "-192",
@@ -10864,10 +10861,6 @@
         {
           "id": "ranked-matchup",
           "label": "Ranked matchup"
-        },
-        {
-          "id": "dgb",
-          "label": "DGB #5"
         }
       ]
     },
@@ -10941,7 +10934,7 @@
       ],
       "broadcastSummary": "YouTube",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "USU -21.5",
         "overUnder": "153.5",
         "homeMoneyline": "-4500",
@@ -11029,7 +11022,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ASU -18.5",
         "overUnder": "147.5",
         "homeMoneyline": "-2200",
@@ -11117,7 +11110,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "VAL -6.5",
         "overUnder": "138.5",
         "homeMoneyline": "+208",
@@ -11205,7 +11198,7 @@
       ],
       "broadcastSummary": "YouTube",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "BOIS -19.5",
         "overUnder": "169.5",
         "homeMoneyline": "-2700",
@@ -11293,7 +11286,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UCI -11.5",
         "overUnder": "147.5",
         "homeMoneyline": "-720",
@@ -11578,7 +11571,7 @@
       ],
       "broadcastSummary": "ESPN+ · Altitude Sports · KTVD-TV (My20) · Blues App · BN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "COL -205",
         "overUnder": "6.5",
         "homeMoneyline": "-205",
@@ -11694,7 +11687,7 @@
       ],
       "broadcastSummary": "ESPN+ · Utah 16 · Mammoth+ · MSGSN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "NJ -115",
         "overUnder": "6.5",
         "homeMoneyline": "-105",
@@ -11890,7 +11883,7 @@
       ],
       "broadcastSummary": "ESPN+ · KONG · Prime Video (Local) · NBC Sports Phil",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "PHI -135",
         "overUnder": "6.5",
         "homeMoneyline": "+114",
@@ -11978,7 +11971,7 @@
       "streaming": [],
       "broadcastSummary": "SEC Network",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ALA -25.5",
         "overUnder": "168.5",
         "homeMoneyline": "-6900",
@@ -12066,7 +12059,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN2",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UTAH -11.5",
         "overUnder": "162.5",
         "homeMoneyline": "-730",
@@ -12154,7 +12147,7 @@
       ],
       "broadcastSummary": "MW+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "NEV -17.5",
         "overUnder": "149.5",
         "homeMoneyline": "-2500",
@@ -12242,7 +12235,7 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SMC -14.5",
         "overUnder": "153.5",
         "homeMoneyline": "-1260",
@@ -12330,11 +12323,11 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "PEPP -2.5",
         "overUnder": "147.5",
-        "homeMoneyline": "+124",
-        "awayMoneyline": "-150",
+        "homeMoneyline": "+120",
+        "awayMoneyline": "-144",
         "homeAbbreviation": "LMU",
         "awayAbbreviation": "PEPP"
       },
@@ -12418,9 +12411,9 @@
       ],
       "broadcastSummary": "ESPN+",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SF -5.5",
-        "overUnder": "134.5",
+        "overUnder": "135.5",
         "homeMoneyline": "-250",
         "awayMoneyline": "+203",
         "homeAbbreviation": "SF",
@@ -12506,7 +12499,7 @@
       "streaming": [],
       "broadcastSummary": "FS1",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UCLA -9.5",
         "overUnder": "147.5",
         "homeMoneyline": "-463",
@@ -12613,7 +12606,7 @@
       ],
       "broadcastSummary": "KUNP 16 · BlazerVision · DAZN (YES)",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "POR -8.5",
         "overUnder": "221.5",
         "homeMoneyline": "-336",
@@ -12690,7 +12683,7 @@
       "streaming": [],
       "broadcastSummary": null,
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "PHI -9.5",
         "overUnder": "231.5",
         "homeMoneyline": "+313",
@@ -12806,7 +12799,7 @@
       ],
       "broadcastSummary": "ESPN+ · KCOP · Fox 11 Plus · Prime Video (Local)",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ANA -112",
         "overUnder": "6.5",
         "homeMoneyline": "-112",
@@ -12913,9 +12906,9 @@
       ],
       "broadcastSummary": "NBC · Spectrum Sports Net · Spectrum Sports Net +",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "HOU -3.5",
-        "overUnder": "226.5",
+        "overUnder": "224.5",
         "homeMoneyline": "+124",
         "awayMoneyline": "-147",
         "homeAbbreviation": "LAL",
@@ -13010,7 +13003,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "AUB -14",
         "overUnder": "49.5",
         "homeMoneyline": "-485",
@@ -14907,7 +14900,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UK -6",
         "overUnder": "44.5",
         "homeMoneyline": "-225",
@@ -15609,7 +15602,7 @@
       ],
       "broadcastSummary": "ESPN+ · MSGSN · MNMT",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "WSH -135",
         "overUnder": "6.5",
         "homeMoneyline": "+114",
@@ -19390,7 +19383,7 @@
       ],
       "broadcastSummary": "ESPN+ · Scripps Sports · MSGB",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "FLA -162",
         "overUnder": "6.5",
         "homeMoneyline": "-162",
@@ -20296,9 +20289,9 @@
       "streaming": [],
       "broadcastSummary": "TNT",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UTAH -1.5",
-        "overUnder": "60.5",
+        "overUnder": "61.5",
         "homeMoneyline": "-110",
         "awayMoneyline": "-110",
         "homeAbbreviation": "UTAH",
@@ -20732,7 +20725,7 @@
       ],
       "broadcastSummary": "ESPN+ · NESN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "EDM -130",
         "overUnder": "6.5",
         "homeMoneyline": "+110",
@@ -23368,7 +23361,7 @@
       ],
       "broadcastSummary": "ESPN+ · KONG · Prime Video (Local)",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SEA -112",
         "overUnder": "6.5",
         "homeMoneyline": "-108",
@@ -23706,7 +23699,7 @@
       ],
       "broadcastSummary": "ESPN+ · ABTV",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "LA -192",
         "overUnder": "6.5",
         "homeMoneyline": "-192",
@@ -23954,7 +23947,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "FLA -2.5",
         "overUnder": "47.5",
         "homeMoneyline": "+114",
@@ -25586,7 +25579,7 @@
       "streaming": [],
       "broadcastSummary": "CBS",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UCLA -7.5",
         "overUnder": "48.5",
         "homeMoneyline": "-298",
@@ -29555,7 +29548,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MISS -3.5",
         "overUnder": "66.5",
         "homeMoneyline": "-166",
@@ -29578,7 +29571,7 @@
         },
         {
           "id": "dgb",
-          "label": "DGB #1"
+          "label": "DGB #2"
         }
       ]
     },
@@ -31676,7 +31669,7 @@
       "mustWatchReasons": [
         {
           "id": "dgb",
-          "label": "DGB #2"
+          "label": "DGB #1"
         }
       ]
     },
@@ -33779,7 +33772,7 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MIZ -3",
         "overUnder": "42.5",
         "homeMoneyline": "-148",
@@ -34710,11 +34703,11 @@
       ],
       "broadcastSummary": "Prime Video",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CIN -8.5",
         "overUnder": "51.5",
-        "homeMoneyline": "-465",
-        "awayMoneyline": "+360",
+        "homeMoneyline": "-474",
+        "awayMoneyline": "+366",
         "homeAbbreviation": "CIN",
         "awayAbbreviation": "BAL"
       },
@@ -35490,7 +35483,7 @@
       "streaming": [],
       "broadcastSummary": "TNT",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ND -10",
         "overUnder": "43.5",
         "homeMoneyline": "-395",
@@ -37567,7 +37560,7 @@
       "streaming": [],
       "broadcastSummary": "ABC · ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "UGA -17.5",
         "overUnder": "49.5",
         "homeMoneyline": "-900",
@@ -39030,9 +39023,9 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "TEX -3.5",
-        "overUnder": "44.5",
+        "overUnder": "43.5",
         "homeMoneyline": "+145",
         "awayMoneyline": "-175",
         "homeAbbreviation": "WAKE",
@@ -39476,9 +39469,9 @@
       "broadcastSummary": "Paramount+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "CAG +165",
+        "spread": "CAG +160",
         "overUnder": "2.5",
-        "homeMoneyline": "+165",
+        "homeMoneyline": "+160",
         "awayMoneyline": "+175",
         "homeAbbreviation": "CAG",
         "awayAbbreviation": "GEN"
@@ -39830,7 +39823,7 @@
         "spread": "TOR +120",
         "overUnder": "2.5",
         "homeMoneyline": "+120",
-        "awayMoneyline": "+210",
+        "awayMoneyline": "+215",
         "homeAbbreviation": "TOR",
         "awayAbbreviation": "VEN"
       },
@@ -40458,16 +40451,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "MEAC Network",
+          "kind": "streaming",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "MEAC Network"
+      ],
+      "broadcastSummary": "MEAC Network",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Jan 2 · 11:00 AM ET · North Carolina Central Eagles at Norfolk State Spartans · NCAAW · channel not announced",
+      "headline": "Sat, Jan 2 · 11:00 AM ET · North Carolina Central Eagles at Norfolk State Spartans · NCAAW · MEAC Network",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401919654/nc-central-norfolk-st",
       "session": null,
       "mustWatch": false,
@@ -40543,7 +40547,7 @@
       "streaming": [],
       "broadcastSummary": "ABC",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "OU -2.5",
         "overUnder": "37.5",
         "homeMoneyline": "+120",
@@ -43537,19 +43541,28 @@
           "region": "us",
           "lang": "en",
           "origin": "listed"
+        },
+        {
+          "name": "Patriot League TV",
+          "kind": "streaming",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
         }
       ],
       "channels": [],
       "streaming": [
-        "ESPN+"
+        "ESPN+",
+        "Patriot League TV"
       ],
-      "broadcastSummary": "ESPN+",
+      "broadcastSummary": "ESPN+ · Patriot League TV",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Jan 2 · 1:00 PM ET · Loyola Maryland Greyhounds at Army Black Knights · NCAAW · ESPN+",
+      "headline": "Sat, Jan 2 · 1:00 PM ET · Loyola Maryland Greyhounds at Army Black Knights · NCAAW · ESPN+, Patriot League TV",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401919499/loyola-md-army",
       "session": null,
       "mustWatch": false,
@@ -44234,6 +44247,14 @@
       ],
       "broadcasts": [
         {
+          "name": "MASN",
+          "kind": "tv",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        },
+        {
           "name": "FloSports",
           "kind": "streaming",
           "market": "home",
@@ -44242,17 +44263,19 @@
           "origin": "listed"
         }
       ],
-      "channels": [],
+      "channels": [
+        "MASN"
+      ],
       "streaming": [
         "FloSports"
       ],
-      "broadcastSummary": "FloSports",
+      "broadcastSummary": "MASN · FloSports",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffcf70",
-      "headline": "Sat, Jan 2 · 2:00 PM ET · Elon Phoenix at William & Mary Tribe · NCAAM · FloSports",
+      "headline": "Sat, Jan 2 · 2:00 PM ET · Elon Phoenix at William & Mary Tribe · NCAAM · MASN, FloSports",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905221/elon-william-mary",
       "session": null,
       "mustWatch": false,
@@ -47958,16 +47981,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "MEAC Network",
+          "kind": "streaming",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "MEAC Network"
+      ],
+      "broadcastSummary": "MEAC Network",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Jan 2 · 2:00 PM ET · Delaware State Hornets at Coppin State Eagles · NCAAW · channel not announced",
+      "headline": "Sat, Jan 2 · 2:00 PM ET · Delaware State Hornets at Coppin State Eagles · NCAAW · MEAC Network",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401919431/delaware-st-coppin-st",
       "session": null,
       "mustWatch": false,
@@ -48347,16 +48381,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "MEAC Network",
+          "kind": "streaming",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "MEAC Network"
+      ],
+      "broadcastSummary": "MEAC Network",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Jan 2 · 2:00 PM ET · Maryland Eastern Shore Hawks at Morgan State Lady Bears · NCAAW · channel not announced",
+      "headline": "Sat, Jan 2 · 2:00 PM ET · Maryland Eastern Shore Hawks at Morgan State Lady Bears · NCAAW · MEAC Network",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401919614/md-eastern-morgan-st",
       "session": null,
       "mustWatch": false,
@@ -48416,16 +48461,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
-      "channels": [],
+      "broadcasts": [
+        {
+          "name": "NEC Front Row",
+          "kind": "tv",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [
+        "NEC Front Row"
+      ],
       "streaming": [],
-      "broadcastSummary": null,
+      "broadcastSummary": "NEC Front Row",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Jan 2 · 2:00 PM ET · Stonehill Skyhawks at Wagner Seahawks · NCAAW · channel not announced",
+      "headline": "Sat, Jan 2 · 2:00 PM ET · Stonehill Skyhawks at Wagner Seahawks · NCAAW · NEC Front Row",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401919956/stonehill-wagner",
       "session": null,
       "mustWatch": false,
@@ -50326,10 +50382,10 @@
       "broadcastSummary": null,
       "odds": {
         "provider": "DraftKings",
-        "spread": "LOR -135",
+        "spread": "LOR -140",
         "overUnder": "2.5",
-        "homeMoneyline": "-135",
-        "awayMoneyline": "+380",
+        "homeMoneyline": "-140",
+        "awayMoneyline": "+390",
         "homeAbbreviation": "LOR",
         "awayAbbreviation": "AUX"
       },
@@ -51519,6 +51575,14 @@
       ],
       "broadcasts": [
         {
+          "name": "Midco Sports Net",
+          "kind": "tv",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        },
+        {
           "name": "Summit League Network",
           "kind": "streaming",
           "market": "home",
@@ -51527,17 +51591,19 @@
           "origin": "listed"
         }
       ],
-      "channels": [],
+      "channels": [
+        "Midco Sports Net"
+      ],
       "streaming": [
         "Summit League Network"
       ],
-      "broadcastSummary": "Summit League Network",
+      "broadcastSummary": "Midco Sports Net · Summit League Network",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Jan 2 · 3:00 PM ET · Mid America Christian Evangels at Oral Roberts Golden Eagles · NCAAW · Summit League Network",
+      "headline": "Sat, Jan 2 · 3:00 PM ET · Mid America Christian Evangels at Oral Roberts Golden Eagles · NCAAW · Midco Sports Net, Summit League Network",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918780/mid-amr-chrstn-oral-roberts",
       "session": null,
       "mustWatch": false,
@@ -52388,6 +52454,14 @@
       ],
       "broadcasts": [
         {
+          "name": "Midco Sports Net",
+          "kind": "tv",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        },
+        {
           "name": "Summit League Network",
           "kind": "streaming",
           "market": "home",
@@ -52396,17 +52470,19 @@
           "origin": "listed"
         }
       ],
-      "channels": [],
+      "channels": [
+        "Midco Sports Net"
+      ],
       "streaming": [
         "Summit League Network"
       ],
-      "broadcastSummary": "Summit League Network",
+      "broadcastSummary": "Midco Sports Net · Summit League Network",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#f5a6e0",
-      "headline": "Sat, Jan 2 · 3:00 PM ET · Black Hills State Yellow Jackets at South Dakota State Jackrabbits · NCAAW · Summit League Network",
+      "headline": "Sat, Jan 2 · 3:00 PM ET · Black Hills State Yellow Jackets at South Dakota State Jackrabbits · NCAAW · Midco Sports Net, Summit League Network",
       "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401929336/black-hills-st-s-dakota-st",
       "session": null,
       "mustWatch": false,
@@ -52482,11 +52558,11 @@
       "streaming": [],
       "broadcastSummary": "ABC",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "MEM -10.5",
+        "provider": "DraftKings",
+        "spread": "MEM -10",
         "overUnder": "55.5",
-        "homeMoneyline": "+295",
-        "awayMoneyline": "-375",
+        "homeMoneyline": "+310",
+        "awayMoneyline": "-395",
         "homeAbbreviation": "LT",
         "awayAbbreviation": "MEM"
       },
@@ -55545,7 +55621,7 @@
       "streaming": [],
       "broadcastSummary": "CW",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "NDSU -10",
         "overUnder": "44.5",
         "homeMoneyline": "-395",
@@ -56262,11 +56338,11 @@
       "streaming": [],
       "broadcastSummary": "NBC",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "JAX -6.5",
+        "provider": "DraftKings",
+        "spread": "JAX -6",
         "overUnder": "45.5",
-        "homeMoneyline": "-293",
-        "awayMoneyline": "+239",
+        "homeMoneyline": "-283",
+        "awayMoneyline": "+232",
         "homeAbbreviation": "JAX",
         "awayAbbreviation": "WSH"
       },
@@ -61833,7 +61909,7 @@
       "streaming": [],
       "broadcastSummary": "ABC",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "LSU -6.5",
         "overUnder": "52.5",
         "homeMoneyline": "-278",
@@ -63252,7 +63328,7 @@
       ],
       "broadcastSummary": "Peacock",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "KC -7",
         "overUnder": "43.5",
         "homeMoneyline": "+256",
@@ -66605,7 +66681,7 @@
       "streaming": [],
       "broadcastSummary": "Fox",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "LAR -3.5",
         "overUnder": "40.5",
         "homeMoneyline": "+159",
@@ -66693,11 +66769,11 @@
       "streaming": [],
       "broadcastSummary": "CBS",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "BUF -17.5",
         "overUnder": "43.5",
         "homeMoneyline": "+900",
-        "awayMoneyline": "-1580",
+        "awayMoneyline": "-1600",
         "homeAbbreviation": "MIA",
         "awayAbbreviation": "BUF"
       },
@@ -66781,11 +66857,11 @@
       "streaming": [],
       "broadcastSummary": "Fox",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CLE -4.5",
         "overUnder": "40.5",
         "homeMoneyline": "-227",
-        "awayMoneyline": "+189",
+        "awayMoneyline": "+188",
         "homeAbbreviation": "CLE",
         "awayAbbreviation": "IND"
       },
@@ -66869,11 +66945,11 @@
       "streaming": [],
       "broadcastSummary": "CBS",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MIN -4.5",
         "overUnder": "37.5",
-        "homeMoneyline": "+175",
-        "awayMoneyline": "-210",
+        "homeMoneyline": "+178",
+        "awayMoneyline": "-214",
         "homeAbbreviation": "NYJ",
         "awayAbbreviation": "MIN"
       },
@@ -66957,7 +67033,7 @@
       "streaming": [],
       "broadcastSummary": "Fox",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "NO -3",
         "overUnder": "44.5",
         "homeMoneyline": "+134",
@@ -67045,11 +67121,11 @@
       "streaming": [],
       "broadcastSummary": "Fox",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "DAL -3",
         "overUnder": "53.5",
-        "homeMoneyline": "-160",
-        "awayMoneyline": "+135",
+        "homeMoneyline": "-163",
+        "awayMoneyline": "+138",
         "homeAbbreviation": "DAL",
         "awayAbbreviation": "NYG"
       },
@@ -67133,11 +67209,11 @@
       "streaming": [],
       "broadcastSummary": "CBS",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "PIT -1.5",
         "overUnder": "37.5",
-        "homeMoneyline": "+107",
-        "awayMoneyline": "-126",
+        "homeMoneyline": "+104",
+        "awayMoneyline": "-123",
         "homeAbbreviation": "TEN",
         "awayAbbreviation": "PIT"
       },
@@ -67230,7 +67306,7 @@
       "streaming": [],
       "broadcastSummary": "CBS",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SEA -3",
         "overUnder": "45.5",
         "homeMoneyline": "+145",
@@ -72124,7 +72200,7 @@
       "streaming": [],
       "broadcastSummary": "CBS",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "LV -5.5",
         "overUnder": "46.5",
         "homeMoneyline": "+223",
@@ -72212,11 +72288,11 @@
       "streaming": [],
       "broadcastSummary": "Fox",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CHI -4.5",
         "overUnder": "50.5",
-        "homeMoneyline": "-209",
-        "awayMoneyline": "+175",
+        "homeMoneyline": "-213",
+        "awayMoneyline": "+177",
         "homeAbbreviation": "CHI",
         "awayAbbreviation": "DET"
       },
@@ -72305,11 +72381,11 @@
       "streaming": [],
       "broadcastSummary": "Fox",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SF -17.5",
         "overUnder": "40.5",
-        "homeMoneyline": "-1640",
-        "awayMoneyline": "+920",
+        "homeMoneyline": "-1560",
+        "awayMoneyline": "+890",
         "homeAbbreviation": "SF",
         "awayAbbreviation": "PHI"
       },
@@ -74242,11 +74318,11 @@
       "streaming": [],
       "broadcastSummary": "NBC",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "DEN -3",
         "overUnder": "38.5",
         "homeMoneyline": "+129",
-        "awayMoneyline": "-152",
+        "awayMoneyline": "-153",
         "homeAbbreviation": "NE",
         "awayAbbreviation": "DEN"
       },
@@ -77050,11 +77126,11 @@
       "streaming": [],
       "broadcastSummary": "ESPN",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "GB -3.5",
-        "overUnder": "42.5",
-        "homeMoneyline": "-179",
-        "awayMoneyline": "+150",
+        "overUnder": "41.5",
+        "homeMoneyline": "-171",
+        "awayMoneyline": "+144",
         "homeAbbreviation": "GB",
         "awayAbbreviation": "HOU"
       },
@@ -102364,16 +102440,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "Summit League Network",
+          "kind": "streaming",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "Summit League Network"
+      ],
+      "broadcastSummary": "Summit League Network",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffcf70",
-      "headline": "Thu, Jan 7 · 8:00 PM ET · North Dakota Fighting Hawks at Omaha Mavericks · NCAAM · channel not announced",
+      "headline": "Thu, Jan 7 · 8:00 PM ET · North Dakota Fighting Hawks at Omaha Mavericks · NCAAM · Summit League Network",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905697/north-dakota-omaha",
       "session": null,
       "mustWatch": false,
@@ -108966,16 +109053,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
-      "channels": [],
+      "broadcasts": [
+        {
+          "name": "NEC Front Row",
+          "kind": "tv",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [
+        "NEC Front Row"
+      ],
       "streaming": [],
-      "broadcastSummary": null,
+      "broadcastSummary": "NEC Front Row",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffcf70",
-      "headline": "Fri, Jan 8 · 7:00 PM ET · Chicago State Cougars at Fairleigh Dickinson Knights · NCAAM · channel not announced",
+      "headline": "Fri, Jan 8 · 7:00 PM ET · Chicago State Cougars at Fairleigh Dickinson Knights · NCAAM · NEC Front Row",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919744/chicago-st-fdu",
       "session": null,
       "mustWatch": false,
@@ -140863,16 +140961,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
-      "channels": [],
+      "broadcasts": [
+        {
+          "name": "NEC Front Row",
+          "kind": "tv",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
+      "channels": [
+        "NEC Front Row"
+      ],
       "streaming": [],
-      "broadcastSummary": null,
+      "broadcastSummary": "NEC Front Row",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffcf70",
-      "headline": "Sun, Jan 10 · 1:00 PM ET · Fairleigh Dickinson Knights at Long Island University Sharks · NCAAM · channel not announced",
+      "headline": "Sun, Jan 10 · 1:00 PM ET · Fairleigh Dickinson Knights at Long Island University Sharks · NCAAM · NEC Front Row",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919769/fdu-long-island",
       "session": null,
       "mustWatch": false,
@@ -141677,16 +141786,27 @@
           "favorite": false
         }
       ],
-      "broadcasts": [],
+      "broadcasts": [
+        {
+          "name": "Summit League Network",
+          "kind": "streaming",
+          "market": "home",
+          "region": "us",
+          "lang": "en",
+          "origin": "listed"
+        }
+      ],
       "channels": [],
-      "streaming": [],
-      "broadcastSummary": null,
+      "streaming": [
+        "Summit League Network"
+      ],
+      "broadcastSummary": "Summit League Network",
       "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#ffcf70",
-      "headline": "Sun, Jan 10 · 2:00 PM ET · North Dakota Fighting Hawks at St. Thomas Tommies · NCAAM · channel not announced",
+      "headline": "Sun, Jan 10 · 2:00 PM ET · North Dakota Fighting Hawks at St. Thomas Tommies · NCAAM · Summit League Network",
       "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905704/north-dakota-st-thomas",
       "session": null,
       "mustWatch": false,
