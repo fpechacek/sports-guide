@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T15:38:07.764Z",
+  "generatedAt": "2027-01-02T16:28:54.730Z",
   "timezone": "America/New_York",
   "location": "Merritt Island, Florida",
   "range": {
@@ -646,8 +646,8 @@
       "name": "Lazio at Fiorentina",
       "shortName": "LAZ @ FIO",
       "format": "teams",
-      "status": "in-progress",
-      "statusDetail": "76'",
+      "status": "final",
+      "statusDetail": "FT",
       "venue": "Stadio Artemio Franchi",
       "teams": [
         {
@@ -657,8 +657,8 @@
           "abbreviation": "LAZ",
           "homeAway": "away",
           "rank": null,
-          "record": "13-3-0",
-          "score": "1",
+          "record": "13-3-1",
+          "score": "2",
           "color": "#74bde7",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "conferenceId": null,
@@ -671,7 +671,7 @@
           "abbreviation": "FIO",
           "homeAway": "home",
           "rank": null,
-          "record": "3-3-10",
+          "record": "4-3-10",
           "score": "5",
           "color": "#4c1d84",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
@@ -694,21 +694,13 @@
         "Paramount+"
       ],
       "broadcastSummary": "Paramount+",
-      "odds": {
-        "provider": "DraftKings",
-        "spread": "LAZ -105",
-        "overUnder": "3.5",
-        "homeMoneyline": "+230",
-        "awayMoneyline": "-105",
-        "homeAbbreviation": "FIO",
-        "awayAbbreviation": "LAZ"
-      },
+      "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#a9c0ff",
       "headline": "Sat, Jan 2 · 9:00 AM ET · Lazio at Fiorentina · Serie A · Paramount+",
-      "link": "https://www.espn.com/soccer/match/_/gameId/401875014",
+      "link": "https://www.espn.com/soccer/match/_/gameId/401875014/lazio-fiorentina",
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
@@ -734,8 +726,8 @@
       "name": "Venezia at Torino",
       "shortName": "VEN @ TOR",
       "format": "teams",
-      "status": "in-progress",
-      "statusDetail": "77'",
+      "status": "final",
+      "statusDetail": "FT",
       "venue": "Stadio Olimpico Grande Torino",
       "teams": [
         {
@@ -745,7 +737,7 @@
           "abbreviation": "VEN",
           "homeAway": "away",
           "rank": null,
-          "record": "3-2-11",
+          "record": "3-2-12",
           "score": "1",
           "color": "#ffffff",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
@@ -759,8 +751,8 @@
           "abbreviation": "TOR",
           "homeAway": "home",
           "rank": null,
-          "record": "5-4-7",
-          "score": "1",
+          "record": "6-4-7",
+          "score": "2",
           "color": "#9f0000",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "conferenceId": null,
@@ -782,21 +774,13 @@
         "Paramount+"
       ],
       "broadcastSummary": "Paramount+",
-      "odds": {
-        "provider": "DraftKings",
-        "spread": "TOR +135",
-        "overUnder": "2.5",
-        "homeMoneyline": "+135",
-        "awayMoneyline": "+195",
-        "homeAbbreviation": "TOR",
-        "awayAbbreviation": "VEN"
-      },
+      "odds": null,
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
       "color": "#a9c0ff",
       "headline": "Sat, Jan 2 · 9:00 AM ET · Venezia at Torino · Serie A · Paramount+",
-      "link": "https://www.espn.com/soccer/match/_/gameId/401875042",
+      "link": "https://www.espn.com/soccer/match/_/gameId/401875042/venezia-torino",
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
@@ -823,7 +807,7 @@
       "shortName": "HUL @ SUN",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "36'",
+      "statusDetail": "69'",
       "venue": "Stadium of Light",
       "teams": [
         {
@@ -834,7 +818,7 @@
           "homeAway": "away",
           "rank": null,
           "record": "6-7-5",
-          "score": "0",
+          "score": "1",
           "color": "#f28800",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "conferenceId": null,
@@ -911,7 +895,7 @@
       "shortName": "FUL @ NFO",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "38'",
+      "statusDetail": "71'",
       "venue": "The City Ground",
       "teams": [
         {
@@ -999,7 +983,7 @@
       "shortName": "COV @ LIV",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "38'",
+      "statusDetail": "73'",
       "venue": "Anfield",
       "teams": [
         {
@@ -1010,7 +994,7 @@
           "homeAway": "away",
           "rank": null,
           "record": "5-1-12",
-          "score": "0",
+          "score": "1",
           "color": "#87cced",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "conferenceId": null,
@@ -1024,7 +1008,7 @@
           "homeAway": "home",
           "rank": null,
           "record": "9-6-3",
-          "score": "0",
+          "score": "1",
           "color": "#d11317",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "conferenceId": null,
@@ -1096,7 +1080,7 @@
       "shortName": "CRY @ BRE",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "38'",
+      "statusDetail": "71'",
       "venue": "Gtech Community Stadium",
       "teams": [
         {
@@ -1107,7 +1091,7 @@
           "homeAway": "away",
           "rank": null,
           "record": "3-4-11",
-          "score": "1",
+          "score": "2",
           "color": "#0202fb",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "conferenceId": null,
@@ -1121,7 +1105,7 @@
           "homeAway": "home",
           "rank": null,
           "record": "7-8-3",
-          "score": "1",
+          "score": "3",
           "color": "#f42727",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "conferenceId": null,
@@ -1184,7 +1168,7 @@
       "shortName": "IPS @ ARS",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "38'",
+      "statusDetail": "71'",
       "venue": "Emirates Stadium",
       "teams": [
         {
@@ -1209,7 +1193,7 @@
           "homeAway": "home",
           "rank": null,
           "record": "12-5-1",
-          "score": "0",
+          "score": "1",
           "color": "#e20520",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "conferenceId": null,
@@ -1272,7 +1256,7 @@
       "shortName": "VAL @ LEV",
       "format": "teams",
       "status": "in-progress",
-      "statusDetail": "22'",
+      "statusDetail": "54'",
       "venue": "Estadi Ciutat de València",
       "teams": [
         {
@@ -1369,8 +1353,8 @@
       "name": "Marseille at Brest",
       "shortName": "OLM @ BRE",
       "format": "teams",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "in-progress",
+      "statusDetail": "29'",
       "venue": "Stade Francis-Le Blé",
       "teams": [
         {
@@ -1381,7 +1365,7 @@
           "homeAway": "away",
           "rank": null,
           "record": "9-0-5",
-          "score": null,
+          "score": "0",
           "color": "#ffffff",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
           "conferenceId": null,
@@ -1395,7 +1379,7 @@
           "homeAway": "home",
           "rank": null,
           "record": "6-3-5",
-          "score": null,
+          "score": "0",
           "color": "#ef2f24",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
           "conferenceId": null,
@@ -1419,10 +1403,10 @@
       "broadcastSummary": "beIn Sports",
       "odds": {
         "provider": "DraftKings",
-        "spread": "OLM +135",
+        "spread": "OLM +145",
         "overUnder": "2.5",
-        "homeMoneyline": "+190",
-        "awayMoneyline": "+135",
+        "homeMoneyline": "+180",
+        "awayMoneyline": "+145",
         "homeAbbreviation": "BRE",
         "awayAbbreviation": "OLM"
       },
@@ -1431,7 +1415,7 @@
       "favoriteNames": [],
       "color": "#c4d0ff",
       "headline": "Sat, Jan 2 · 11:00 AM ET · Marseille at Brest · Ligue 1 · beIn Sports",
-      "link": "https://www.espn.com/soccer/match/_/gameId/401876367/marseille-brest",
+      "link": "https://www.espn.com/soccer/match/_/gameId/401876367",
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
@@ -1457,8 +1441,8 @@
       "name": "North Carolina Central Eagles at Norfolk State Spartans",
       "shortName": "NCCU @ NORF",
       "format": "teams",
-      "status": "scheduled",
-      "statusDetail": "1/2 - 11:00 AM EST",
+      "status": "in-progress",
+      "statusDetail": "9:08 - 2nd",
       "venue": "Joseph G. Echols Hall",
       "teams": [
         {
@@ -1469,7 +1453,7 @@
           "homeAway": "away",
           "rank": null,
           "record": "4-14",
-          "score": null,
+          "score": "18",
           "color": "#880023",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
           "conferenceId": "16",
@@ -1483,7 +1467,7 @@
           "homeAway": "home",
           "rank": null,
           "record": "7-10",
-          "score": null,
+          "score": "21",
           "color": "#0c8968",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
           "conferenceId": "16",
@@ -1511,7 +1495,7 @@
       "favoriteNames": [],
       "color": "#f5a6e0",
       "headline": "Sat, Jan 2 · 11:00 AM ET · North Carolina Central Eagles at Norfolk State Spartans · NCAAW · MEAC Network",
-      "link": "https://www.espn.com/womens-college-basketball/game/_/gameId/401919654/nc-central-norfolk-st",
+      "link": "https://www.espn.com/womens-college-basketball/game?gameId=401919654",
       "session": null,
       "mustWatch": false,
       "mustWatchReasons": []
@@ -1587,10 +1571,10 @@
       "broadcastSummary": "ABC",
       "odds": {
         "provider": "DraftKings",
-        "spread": "WIS -2.5",
+        "spread": "WIS -3",
         "overUnder": "38.5",
-        "homeMoneyline": "-135",
-        "awayMoneyline": "+114",
+        "homeMoneyline": "-175",
+        "awayMoneyline": "+145",
         "homeAbbreviation": "WIS",
         "awayAbbreviation": "OU"
       },
@@ -1680,10 +1664,10 @@
       "broadcastSummary": "Paramount+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "ROMA -260",
+        "spread": "ROMA -265",
         "overUnder": "4.5",
-        "homeMoneyline": "-260",
-        "awayMoneyline": "+475",
+        "homeMoneyline": "-265",
+        "awayMoneyline": "+500",
         "homeAbbreviation": "ROMA",
         "awayAbbreviation": "FRO"
       },
@@ -1769,7 +1753,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "CAM -2.5",
-        "overUnder": "140.5",
+        "overUnder": "143.5",
         "homeMoneyline": "-150",
         "awayMoneyline": "+124",
         "homeAbbreviation": "CAM",
@@ -1857,9 +1841,9 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "UML -6.5",
-        "overUnder": "138.5",
-        "homeMoneyline": "-262",
-        "awayMoneyline": "+213",
+        "overUnder": "139.5",
+        "homeMoneyline": "-271",
+        "awayMoneyline": "+220",
         "homeAbbreviation": "UML",
         "awayAbbreviation": "UNH"
       },
@@ -2033,7 +2017,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "XAV -7.5",
-        "overUnder": "140.5",
+        "overUnder": "138.5",
         "homeMoneyline": "-332",
         "awayMoneyline": "+265",
         "homeAbbreviation": "XAV",
@@ -2210,8 +2194,8 @@
         "provider": "DraftKings",
         "spread": "PUR -8.5",
         "overUnder": "149.5",
-        "homeMoneyline": "-397",
-        "awayMoneyline": "+314",
+        "homeMoneyline": "-421",
+        "awayMoneyline": "+331",
         "homeAbbreviation": "PUR",
         "awayAbbreviation": "RUTG"
       },
@@ -2297,7 +2281,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "ISU -3.5",
-        "overUnder": "150.5",
+        "overUnder": "149.5",
         "homeMoneyline": "-162",
         "awayMoneyline": "+134",
         "homeAbbreviation": "ISU",
@@ -2389,10 +2373,10 @@
       "broadcastSummary": "ESPN2",
       "odds": {
         "provider": "DraftKings",
-        "spread": "BAY -14.5",
-        "overUnder": "154.5",
-        "homeMoneyline": "-1320",
-        "awayMoneyline": "+880",
+        "spread": "BAY -13.5",
+        "overUnder": "152.5",
+        "homeMoneyline": "-1220",
+        "awayMoneyline": "+820",
         "homeAbbreviation": "BAY",
         "awayAbbreviation": "KSU"
       },
@@ -2477,10 +2461,10 @@
       "broadcastSummary": "Fox",
       "odds": {
         "provider": "DraftKings",
-        "spread": "CIN -1.5",
-        "overUnder": "138.5",
-        "homeMoneyline": "-117",
-        "awayMoneyline": "-103",
+        "spread": "TTU -1.5",
+        "overUnder": "140.5",
+        "homeMoneyline": "-106",
+        "awayMoneyline": "-113",
         "homeAbbreviation": "CIN",
         "awayAbbreviation": "TTU"
       },
@@ -2672,7 +2656,7 @@
         "spread": "BOU +120",
         "overUnder": "2.5",
         "homeMoneyline": "+120",
-        "awayMoneyline": "+220",
+        "awayMoneyline": "+210",
         "homeAbbreviation": "BOU",
         "awayAbbreviation": "AVL"
       },
@@ -2757,10 +2741,10 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "RSO -155",
+        "spread": "RSO -145",
         "overUnder": "2.5",
-        "homeMoneyline": "-155",
-        "awayMoneyline": "+390",
+        "homeMoneyline": "-145",
+        "awayMoneyline": "+380",
         "homeAbbreviation": "RSO",
         "awayAbbreviation": "OSA"
       },
@@ -3109,10 +3093,10 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "WCU -7.5",
+        "spread": "WCU -8.5",
         "overUnder": "148.5",
-        "homeMoneyline": "-362",
-        "awayMoneyline": "+288",
+        "homeMoneyline": "-365",
+        "awayMoneyline": "+290",
         "homeAbbreviation": "WCU",
         "awayAbbreviation": "VMI"
       },
@@ -3198,9 +3182,9 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "APP -5.5",
-        "overUnder": "134.5",
-        "homeMoneyline": "-247",
-        "awayMoneyline": "+201",
+        "overUnder": "135.5",
+        "homeMoneyline": "-232",
+        "awayMoneyline": "+189",
         "homeAbbreviation": "APP",
         "awayAbbreviation": "USA"
       },
@@ -3287,8 +3271,8 @@
         "provider": "DraftKings",
         "spread": "CCU -9.5",
         "overUnder": "146.5",
-        "homeMoneyline": "-475",
-        "awayMoneyline": "+369",
+        "homeMoneyline": "-458",
+        "awayMoneyline": "+357",
         "homeAbbreviation": "CCU",
         "awayAbbreviation": "ULM"
       },
@@ -3374,7 +3358,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "GAST -6.5",
-        "overUnder": "132.5",
+        "overUnder": "131.5",
         "homeMoneyline": "-270",
         "awayMoneyline": "+219",
         "homeAbbreviation": "GAST",
@@ -3550,7 +3534,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "NCSU -7.5",
-        "overUnder": "139.5",
+        "overUnder": "142.5",
         "homeMoneyline": "-353",
         "awayMoneyline": "+281",
         "homeAbbreviation": "NCSU",
@@ -3813,10 +3797,10 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "COLG -3.5",
-        "overUnder": "142.5",
-        "homeMoneyline": "+141",
-        "awayMoneyline": "-171",
+        "spread": "COLG -4.5",
+        "overUnder": "143.5",
+        "homeMoneyline": "+149",
+        "awayMoneyline": "-181",
         "homeAbbreviation": "LAF",
         "awayAbbreviation": "COLG"
       },
@@ -3890,10 +3874,10 @@
       "broadcastSummary": null,
       "odds": {
         "provider": "DraftKings",
-        "spread": "CLE -2.5",
+        "spread": "CLE -1.5",
         "overUnder": "216.5",
-        "homeMoneyline": "+114",
-        "awayMoneyline": "-135",
+        "homeMoneyline": "+104",
+        "awayMoneyline": "-123",
         "homeAbbreviation": "CHA",
         "awayAbbreviation": "CLE"
       },
@@ -5667,7 +5651,7 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "KENN -4.5",
+        "spread": "KENN -5.5",
         "overUnder": "147.5",
         "homeMoneyline": "-223",
         "awayMoneyline": "+183",
@@ -6021,8 +6005,8 @@
         "provider": "DraftKings",
         "spread": "AKR -9.5",
         "overUnder": "150.5",
-        "homeMoneyline": "-452",
-        "awayMoneyline": "+353",
+        "homeMoneyline": "-431",
+        "awayMoneyline": "+338",
         "homeAbbreviation": "AKR",
         "awayAbbreviation": "WMU"
       },
@@ -6108,7 +6092,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "BGSU -1.5",
-        "overUnder": "159.5",
+        "overUnder": "160.5",
         "homeMoneyline": "-111",
         "awayMoneyline": "-109",
         "homeAbbreviation": "BGSU",
@@ -6289,7 +6273,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "JMU -9.5",
-        "overUnder": "145.5",
+        "overUnder": "144.5",
         "homeMoneyline": "-535",
         "awayMoneyline": "+411",
         "homeAbbreviation": "JMU",
@@ -6552,10 +6536,10 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "BELL -3.5",
+        "spread": "BELL -2.5",
         "overUnder": "144.5",
-        "homeMoneyline": "-177",
-        "awayMoneyline": "+146",
+        "homeMoneyline": "-159",
+        "awayMoneyline": "+132",
         "homeAbbreviation": "BELL",
         "awayAbbreviation": "WGA"
       },
@@ -6805,10 +6789,10 @@
       "broadcastSummary": null,
       "odds": {
         "provider": "DraftKings",
-        "spread": "CHST -1.5",
+        "spread": "CCSU -1.5",
         "overUnder": "125.5",
-        "homeMoneyline": "-113",
-        "awayMoneyline": "-107",
+        "homeMoneyline": "-106",
+        "awayMoneyline": "-114",
         "homeAbbreviation": "CHST",
         "awayAbbreviation": "CCSU"
       },
@@ -7146,7 +7130,7 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "AMER -15.5",
+        "spread": "AMER -16.5",
         "overUnder": "143.5",
         "homeMoneyline": "-1520",
         "awayMoneyline": "+980",
@@ -7327,10 +7311,10 @@
       "broadcastSummary": "Fox",
       "odds": {
         "provider": "DraftKings",
-        "spread": "MICH -13.5",
+        "spread": "MICH -14.5",
         "overUnder": "160.5",
-        "homeMoneyline": "-1040",
-        "awayMoneyline": "+720",
+        "homeMoneyline": "-1120",
+        "awayMoneyline": "+770",
         "homeAbbreviation": "MICH",
         "awayAbbreviation": "WASH"
       },
@@ -7592,7 +7576,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "STET -1.5",
-        "overUnder": "156.5",
+        "overUnder": "155.5",
         "homeMoneyline": "-120",
         "awayMoneyline": "+100",
         "homeAbbreviation": "STET",
@@ -10346,10 +10330,10 @@
       "broadcastSummary": "B1G+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "ILL -9.5",
+        "spread": "ILL -8.5",
         "overUnder": "143.5",
-        "homeMoneyline": "+350",
-        "awayMoneyline": "-455",
+        "homeMoneyline": "+295",
+        "awayMoneyline": "-375",
         "homeAbbreviation": "RUTG",
         "awayAbbreviation": "ILL"
       },
@@ -14866,7 +14850,7 @@
       "broadcastSummary": "CBS",
       "odds": {
         "provider": "DraftKings",
-        "spread": "NEB -4.5",
+        "spread": "NEB -3.5",
         "overUnder": "148.5",
         "homeMoneyline": "-188",
         "awayMoneyline": "+155",
@@ -15057,7 +15041,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "MEM -14",
-        "overUnder": "54.5",
+        "overUnder": "52.5",
         "homeMoneyline": "+390",
         "awayMoneyline": "-520",
         "homeAbbreviation": "LT",
@@ -15673,9 +15657,9 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "BRY -8.5",
-        "overUnder": "132.5",
-        "homeMoneyline": "-421",
-        "awayMoneyline": "+331",
+        "overUnder": "129.5",
+        "homeMoneyline": "-439",
+        "awayMoneyline": "+343",
         "homeAbbreviation": "BRY",
         "awayAbbreviation": "ME"
       },
@@ -15938,8 +15922,8 @@
         "provider": "DraftKings",
         "spread": "UVU -3.5",
         "overUnder": "159.5",
-        "homeMoneyline": "-166",
-        "awayMoneyline": "+137",
+        "homeMoneyline": "-172",
+        "awayMoneyline": "+141",
         "homeAbbreviation": "UVU",
         "awayAbbreviation": "CSUN"
       },
@@ -16113,7 +16097,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "JKST -5.5",
-        "overUnder": "151.5",
+        "overUnder": "150.5",
         "homeMoneyline": "+184",
         "awayMoneyline": "-225",
         "homeAbbreviation": "ALCN",
@@ -16366,9 +16350,9 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "MORG -7.5",
-        "overUnder": "136.5",
-        "homeMoneyline": "-348",
-        "awayMoneyline": "+277",
+        "overUnder": "135.5",
+        "homeMoneyline": "-361",
+        "awayMoneyline": "+287",
         "homeAbbreviation": "MORG",
         "awayAbbreviation": "UMES"
       },
@@ -16542,7 +16526,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "GW -7.5",
-        "overUnder": "145.5",
+        "overUnder": "143.5",
         "homeMoneyline": "-364",
         "awayMoneyline": "+289",
         "homeAbbreviation": "GW",
@@ -17605,10 +17589,10 @@
       "broadcastSummary": "CW",
       "odds": {
         "provider": "DraftKings",
-        "spread": "NDSU -10",
+        "spread": "NDSU -7.5",
         "overUnder": "43.5",
-        "homeMoneyline": "-410",
-        "awayMoneyline": "+320",
+        "homeMoneyline": "-345",
+        "awayMoneyline": "+275",
         "homeAbbreviation": "NDSU",
         "awayAbbreviation": "OHIO"
       },
@@ -17695,8 +17679,8 @@
         "provider": "DraftKings",
         "spread": "TNST -12.5",
         "overUnder": "146.5",
-        "homeMoneyline": "+640",
-        "awayMoneyline": "-890",
+        "homeMoneyline": "+620",
+        "awayMoneyline": "-860",
         "homeAbbreviation": "EIU",
         "awayAbbreviation": "TNST"
       },
@@ -18045,10 +18029,10 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "HCU -7.5",
+        "spread": "HCU -8.5",
         "overUnder": "142.5",
-        "homeMoneyline": "-337",
-        "awayMoneyline": "+269",
+        "homeMoneyline": "-371",
+        "awayMoneyline": "+295",
         "homeAbbreviation": "HCU",
         "awayAbbreviation": "UIW"
       },
@@ -18475,9 +18459,9 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "JAX -6.5",
-        "overUnder": "43.5",
-        "homeMoneyline": "-307",
-        "awayMoneyline": "+250",
+        "overUnder": "42.5",
+        "homeMoneyline": "-303",
+        "awayMoneyline": "+246",
         "homeAbbreviation": "JAX",
         "awayAbbreviation": "WSH"
       },
@@ -18912,7 +18896,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "EWU -5.5",
-        "overUnder": "165.5",
+        "overUnder": "164.5",
         "homeMoneyline": "-214",
         "awayMoneyline": "+176",
         "homeAbbreviation": "EWU",
@@ -19089,8 +19073,8 @@
         "provider": "DraftKings",
         "spread": "LIP -4.5",
         "overUnder": "160.5",
-        "homeMoneyline": "-195",
-        "awayMoneyline": "+160",
+        "homeMoneyline": "-201",
+        "awayMoneyline": "+165",
         "homeAbbreviation": "LIP",
         "awayAbbreviation": "UNA"
       },
@@ -19440,7 +19424,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "AAMU -12.5",
-        "overUnder": "140.5",
+        "overUnder": "141.5",
         "homeMoneyline": "-890",
         "awayMoneyline": "+640",
         "homeAbbreviation": "AAMU",
@@ -19684,10 +19668,10 @@
       "broadcastSummary": "NBA TV",
       "odds": {
         "provider": "DraftKings",
-        "spread": "DEN -4.5",
+        "spread": "DEN -3.5",
         "overUnder": "226.5",
-        "homeMoneyline": "-174",
-        "awayMoneyline": "+146",
+        "homeMoneyline": "-163",
+        "awayMoneyline": "+137",
         "homeAbbreviation": "DEN",
         "awayAbbreviation": "NY"
       },
@@ -21246,7 +21230,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "RGV -2.5",
-        "overUnder": "141.5",
+        "overUnder": "142.5",
         "homeMoneyline": "-143",
         "awayMoneyline": "+118",
         "homeAbbreviation": "RGV",
@@ -21600,7 +21584,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "TEX -1.5",
-        "overUnder": "151.5",
+        "overUnder": "152.5",
         "homeMoneyline": "-124",
         "awayMoneyline": "+103",
         "homeAbbreviation": "TEX",
@@ -21784,10 +21768,10 @@
       "broadcastSummary": "ESPN+",
       "odds": {
         "provider": "DraftKings",
-        "spread": "NAU -2.5",
-        "overUnder": "143.5",
-        "homeMoneyline": "+114",
-        "awayMoneyline": "-138",
+        "spread": "NAU -1.5",
+        "overUnder": "144.5",
+        "homeMoneyline": "+104",
+        "awayMoneyline": "-125",
         "homeAbbreviation": "IDST",
         "awayAbbreviation": "NAU"
       },
@@ -21961,7 +21945,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "UVA -13.5",
-        "overUnder": "146.5",
+        "overUnder": "145.5",
         "homeMoneyline": "-980",
         "awayMoneyline": "+690",
         "homeAbbreviation": "UVA",
@@ -23924,10 +23908,10 @@
       "broadcastSummary": "ESPN+ · NBC Sports BA",
       "odds": {
         "provider": "DraftKings",
-        "spread": "TOR -142",
+        "spread": "TOR -148",
         "overUnder": "6.5",
-        "homeMoneyline": "+120",
-        "awayMoneyline": "-142",
+        "homeMoneyline": "+124",
+        "awayMoneyline": "-148",
         "homeAbbreviation": "SJ",
         "awayAbbreviation": "TOR"
       },
@@ -24650,7 +24634,7 @@
       "broadcastSummary": "FS1",
       "odds": {
         "provider": "DraftKings",
-        "spread": "UNM -11.5",
+        "spread": "UNM -10.5",
         "overUnder": "146.5",
         "homeMoneyline": "+508",
         "awayMoneyline": "-680",
@@ -25737,7 +25721,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "OKC -12.5",
-        "overUnder": "228.5",
+        "overUnder": "227.5",
         "homeMoneyline": "-610",
         "awayMoneyline": "+451",
         "homeAbbreviation": "OKC",
@@ -25827,7 +25811,7 @@
         "spread": "KC -7",
         "overUnder": "43.5",
         "homeMoneyline": "+299",
-        "awayMoneyline": "-375",
+        "awayMoneyline": "-376",
         "homeAbbreviation": "LAC",
         "awayAbbreviation": "KC"
       },
@@ -25931,10 +25915,10 @@
       "broadcastSummary": "ESPN+ · Prime Video (Local) · CHSN",
       "odds": {
         "provider": "DraftKings",
-        "spread": "DAL -298",
+        "spread": "DAL -278",
         "overUnder": "5.5",
-        "homeMoneyline": "-298",
-        "awayMoneyline": "+240",
+        "homeMoneyline": "-278",
+        "awayMoneyline": "+225",
         "homeAbbreviation": "DAL",
         "awayAbbreviation": "CHI"
       },
@@ -26109,8 +26093,8 @@
         "provider": "DraftKings",
         "spread": "NEV -1.5",
         "overUnder": "148.5",
-        "homeMoneyline": "-109",
-        "awayMoneyline": "-111",
+        "homeMoneyline": "-104",
+        "awayMoneyline": "-116",
         "homeAbbreviation": "WYO",
         "awayAbbreviation": "NEV"
       },
@@ -26284,7 +26268,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "WAKE -1.5",
-        "overUnder": "150.5",
+        "overUnder": "149.5",
         "homeMoneyline": "-120",
         "awayMoneyline": "+100",
         "homeAbbreviation": "WAKE",
@@ -26460,7 +26444,7 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "UCSD -1.5",
-        "overUnder": "145.5",
+        "overUnder": "146.5",
         "homeMoneyline": "+106",
         "awayMoneyline": "-128",
         "homeAbbreviation": "LBSU",
@@ -26840,7 +26824,7 @@
       "broadcastSummary": "CBS Sports Network",
       "odds": {
         "provider": "DraftKings",
-        "spread": "SMC -12.5",
+        "spread": "SMC -13.5",
         "overUnder": "151.5",
         "homeMoneyline": "-930",
         "awayMoneyline": "+660",
@@ -26930,8 +26914,8 @@
         "provider": "DraftKings",
         "spread": "SEA -12.5",
         "overUnder": "143.5",
-        "homeMoneyline": "-810",
-        "awayMoneyline": "+587",
+        "homeMoneyline": "-840",
+        "awayMoneyline": "+610",
         "homeAbbreviation": "SEA",
         "awayAbbreviation": "LMU"
       },
@@ -29733,7 +29717,7 @@
         "provider": "DraftKings",
         "spread": "MIN -3.5",
         "overUnder": "38.5",
-        "homeMoneyline": "+154",
+        "homeMoneyline": "+155",
         "awayMoneyline": "-184",
         "homeAbbreviation": "NYJ",
         "awayAbbreviation": "MIN"
@@ -33496,7 +33480,15 @@
         "ESPN+"
       ],
       "broadcastSummary": "ESPN+",
-      "odds": null,
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "EDM -112",
+        "overUnder": "6.5",
+        "homeMoneyline": "-108",
+        "awayMoneyline": "-112",
+        "homeAbbreviation": "PIT",
+        "awayAbbreviation": "EDM"
+      },
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
@@ -35108,7 +35100,7 @@
         "provider": "DraftKings",
         "spread": "CHI -6",
         "overUnder": "48.5",
-        "homeMoneyline": "-241",
+        "homeMoneyline": "-242",
         "awayMoneyline": "+200",
         "homeAbbreviation": "CHI",
         "awayAbbreviation": "DET"
@@ -35886,7 +35878,15 @@
         "ESPN+"
       ],
       "broadcastSummary": "ESPN+ · MSG · CBJNHL",
-      "odds": null,
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "NYR -155",
+        "overUnder": "6.5",
+        "homeMoneyline": "-155",
+        "awayMoneyline": "+130",
+        "homeAbbreviation": "NYR",
+        "awayAbbreviation": "CBJ"
+      },
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
@@ -36588,7 +36588,15 @@
         "BN+"
       ],
       "broadcastSummary": "ESPN+ · Blues App · BN+",
-      "odds": null,
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "STL -205",
+        "overUnder": "6.5",
+        "homeMoneyline": "-205",
+        "awayMoneyline": "+170",
+        "homeAbbreviation": "STL",
+        "awayAbbreviation": "CGY"
+      },
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
@@ -36875,7 +36883,15 @@
         "Prime Video (Local)"
       ],
       "broadcastSummary": "ESPN+ · KCOP · Fox 11 Plus · Prime Video (Local) · NBC Sports Phil",
-      "odds": null,
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "ANA -130",
+        "overUnder": "6.5",
+        "homeMoneyline": "-130",
+        "awayMoneyline": "+110",
+        "homeAbbreviation": "ANA",
+        "awayAbbreviation": "PHI"
+      },
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
@@ -36974,7 +36990,15 @@
         "Prime Video (Local)"
       ],
       "broadcastSummary": "ESPN+ · KONG · Prime Video (Local)",
-      "odds": null,
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "SEA -192",
+        "overUnder": "6.5",
+        "homeMoneyline": "-192",
+        "awayMoneyline": "+160",
+        "homeAbbreviation": "SEA",
+        "awayAbbreviation": "VAN"
+      },
       "favorite": false,
       "favoriteIds": [],
       "favoriteNames": [],
@@ -40909,7 +40933,7 @@
           "abbreviation": "VEN",
           "homeAway": "home",
           "rank": null,
-          "record": "3-2-11",
+          "record": "3-2-12",
           "score": null,
           "color": "#ffffff",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
@@ -41099,10 +41123,10 @@
       "broadcastSummary": null,
       "odds": {
         "provider": "DraftKings",
-        "spread": "NFO -175",
+        "spread": "NFO -170",
         "overUnder": "2.5",
-        "homeMoneyline": "-175",
-        "awayMoneyline": "+475",
+        "homeMoneyline": "-170",
+        "awayMoneyline": "+450",
         "homeAbbreviation": "NFO",
         "awayAbbreviation": "HUL"
       },
@@ -41379,7 +41403,7 @@
           "abbreviation": "FIO",
           "homeAway": "away",
           "rank": null,
-          "record": "3-3-10",
+          "record": "4-3-10",
           "score": null,
           "color": "#4c1d84",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
@@ -47309,7 +47333,7 @@
           "abbreviation": "TOR",
           "homeAway": "away",
           "rank": null,
-          "record": "5-4-7",
+          "record": "6-4-7",
           "score": null,
           "color": "#9f0000",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
@@ -48155,7 +48179,7 @@
           "abbreviation": "LAZ",
           "homeAway": "home",
           "rank": null,
-          "record": "13-3-0",
+          "record": "13-3-1",
           "score": null,
           "color": "#74bde7",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
@@ -102109,7 +102133,7 @@
           "abbreviation": "LAZ",
           "homeAway": "away",
           "rank": null,
-          "record": "13-3-0",
+          "record": "13-3-1",
           "score": null,
           "color": "#74bde7",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
@@ -102485,7 +102509,7 @@
           "abbreviation": "FIO",
           "homeAway": "home",
           "rank": null,
-          "record": "3-3-10",
+          "record": "4-3-10",
           "score": null,
           "color": "#4c1d84",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
@@ -102551,7 +102575,7 @@
           "abbreviation": "VEN",
           "homeAway": "away",
           "rank": null,
-          "record": "3-2-11",
+          "record": "3-2-12",
           "score": null,
           "color": "#ffffff",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
@@ -103523,7 +103547,7 @@
           "abbreviation": "TOR",
           "homeAway": "home",
           "rank": null,
-          "record": "5-4-7",
+          "record": "6-4-7",
           "score": null,
           "color": "#9f0000",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
@@ -119638,10 +119662,10 @@
       "broadcastSummary": null,
       "odds": {
         "provider": "DraftKings",
-        "spread": "LIV -235",
+        "spread": "LIV -180",
         "overUnder": "3.5",
-        "homeMoneyline": "-235",
-        "awayMoneyline": "+475",
+        "homeMoneyline": "-180",
+        "awayMoneyline": "+360",
         "homeAbbreviation": "LIV",
         "awayAbbreviation": "CRY"
       },
@@ -143631,8 +143655,8 @@
         "provider": "DraftKings",
         "spread": "ND -5.5",
         "overUnder": "56.5",
-        "homeMoneyline": "+180",
-        "awayMoneyline": "-218",
+        "homeMoneyline": "+170",
+        "awayMoneyline": "-205",
         "homeAbbreviation": "UTAH",
         "awayAbbreviation": "ND"
       },
